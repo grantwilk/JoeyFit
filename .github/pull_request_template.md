@@ -1,9 +1,8 @@
-## What Changed and Why
+## What Changed
 
-<!-- Use one short bullet per point. Replace the placeholders and remove the issue link if it doesn't apply. -->
+<!-- Introduce the problem and how this PR addresses it in one sentence. Use one short sentence per bullet below, with one topic per bullet. -->
 
-- [Give the context, problem, and proposed solution in one or two sentences.]
-- Closes #[issue number]
+[One-sentence introduction.]
 
 ### Changes
 
@@ -23,7 +22,7 @@
 
 - [Choice, rationale, and any important trade-off]
 
-## Validation and Follow-Up
+## Validation
 
 ### Checks Completed
 
@@ -31,20 +30,23 @@
 
 - [Check performed, observed result, and link to evidence if useful]
 
-### Risks
-
-<!-- What could go wrong? -->
-
-- [Possible failure, impact, and mitigation]
-
 ### Checks Remaining
 
 <!-- Distinguish unverified behavior from checks that passed. -->
 
 - [What still needs checking, when, and why]
 
+### Risks
+
+<!-- What could go wrong? -->
+
+- [Possible failure, impact, and mitigation]
+
 ### Human Review
 
 <!-- What specifically requires human judgment? -->
 
 - [Concrete question with a link to the relevant change]
+
+<!-- Replace the issue number or remove this line if it does not apply. -->
+Closes #[issue number]
