@@ -1,6 +1,6 @@
-# Fitness Pyramid
+# Fitness Platform
 
-Daily guidance and weekly coaching for a trainee working toward HYROX.
+Trainees and trainers set fitness goals together, track progress, and adapt training to everyday life.
 
 ## Discovery
 

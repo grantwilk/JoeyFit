@@ -1,43 +1,43 @@
 # User Stories
 
-These stories describe the program from the perspective of each [actor](actors.md).
+These stories describe what each [actor](actors.md) needs across different fitness goals and training programs.
 
 ## Trainee
 
-### Planning My Week and Tracking Progress
+### Setting Goals and Planning Ahead
 
 | ID | As a trainee, I want to… | So I can… |
 | --- | --- | --- |
-| T1 | See my current level, its purpose, and the milestones for each level | Understand why health and consistency come first and set realistic expectations for HYROX. |
-| T2 | Review Health Foundation milestones with my trainer without submitting daily workout evidence | Focus on getting my health questions answered and understanding my limits. |
-| T3 | See the week at a glance and the next three days in detail | Reserve time around work and home commitments. |
-| T4 | Tell the trainer what is getting in the way, including limited time or energy | Get a plan that fits my circumstances. |
-| T5 | See what I have earned, what I need to maintain, and why my level changed after a review | Know what to keep doing and what to work on next. |
+| T1 | Set a goal with my trainer and break it into meaningful milestones | Recognize progress along the way. |
+| T2 | Understand what I need to be ready for the next step | Prepare at a pace that suits my abilities. |
+| T3 | See upcoming activities and how much time they take | Fit training around my other commitments. |
+| T4 | Share changes in my availability, energy, or circumstances | Work with my trainer to keep the plan realistic. |
+| T5 | See how my progress compares with my goal and why my plan has changed | Understand what to keep doing and where to focus next. |
 
-### On a Workout Day
+### Following the Plan
 
 | ID | As a trainee, I want to… | So I can… |
 | --- | --- | --- |
-| T6 | Wake up to a phone notification with today's personalized workout, how long it takes, and what evidence to provide | Start the day knowing what to do without asking my trainer. |
-| T7 | Reply directly to that notification to report completion with evidence, such as a workout photo or a recorded activity | Show what I did in one step without keeping a second log. |
-| T8 | Receive one afternoon reminder only if I still owe evidence | Have time to finish the workout or send proof I forgot to submit. |
-| T9 | See a scheduled workout marked missed if I haven't provided evidence by the end of the day | Know what my trainer and I will need to discuss, even if I did the workout and forgot to reply. |
+| T6 | Know what to do next, how to do it, and why it matters | Train independently between conversations with my trainer. |
+| T7 | Report what I did and share supporting evidence when appropriate | Give my trainer a clear picture of my effort with minimal recordkeeping. |
+| T8 | Get a timely reminder when something is outstanding | Follow through on a commitment I might otherwise forget. |
+| T9 | See what I missed and how to resume | Get back on track after an interruption. |
 
 ## Trainer
 
 | ID | As a trainer, I want to… | So I can… |
 | --- | --- | --- |
-| R1 | Set guidance for the first levels and add later levels as the trainee progresses | Tailor the program without writing daily workouts. |
-| R2 | Define measurable achievements and what the trainee must keep doing at each level | Explain what it takes to advance and maintain earlier progress. |
-| R3 | See a weekly dashboard comparing planned workouts, completion reports, missed days, and reported obstacles | Prepare for the check-in without chasing daily updates. |
-| R4 | Review every piece of evidence alongside its workout on the weekly dashboard | Check the trainee's own reports and discuss any gaps with them. |
-| R5 | Decide at the weekly check-in whether to promote, hold, or demote the trainee based on verified milestones and continued progress at earlier levels | Require demonstrated progress before promotion and judge whether a missed day signals a lapse. |
-| R6 | Recognize progress, offer advice, and adjust upcoming plans with the trainee | Help them work through obstacles and stay motivated. |
+| R1 | Tailor training to the trainee's goals, experience, and circumstances | Give them personalized guidance without planning every activity myself. |
+| R2 | Agree with the trainee on how to measure progress and what evidence fits each milestone | Make expectations clear before training begins. |
+| R3 | Compare planned activities with reported results, gaps, and obstacles | Spot patterns and decide where support would help most. |
+| R4 | Review the evidence behind each reported activity | Recognize achievements and discuss anything that needs clarification. |
+| R5 | Use demonstrated progress and the trainee's feedback to decide when to advance, maintain, or revisit earlier work | Keep the challenge appropriate as their abilities change. |
+| R6 | Offer encouragement, give feedback, and revise the plan with the trainee | Help them stay motivated and work through setbacks. |
 
 ## Developer
 
 | ID | As a developer, I want to… | So I can… |
 | --- | --- | --- |
-| D1 | Identify and recover from failures in daily notifications or evidence collection | Keep the service dependable without asking the trainer to take over. |
-| D2 | Keep coaching decisions separate from software updates | Let the trainer adjust goals and activities without my help. |
-| D3 | See monthly operating costs and their main contributors | Keep the service affordable as usage changes. |
+| D1 | Detect and resolve service failures | Keep training and coaching dependable. |
+| D2 | Support different goals, schedules, and measures of progress | Let trainers adapt their programs without needing a software change. |
+| D3 | Understand what drives operating costs | Keep the platform affordable as usage changes. |
