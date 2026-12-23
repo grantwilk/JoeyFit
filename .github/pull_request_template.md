@@ -36,17 +36,11 @@
 
 - [What still needs checking, when, and why]
 
-### Risks
-
-<!-- What could go wrong? -->
-
-- [Possible failure, impact, and mitigation]
-
 ### Human Review
 
-<!-- What specifically requires human judgment? -->
+<!-- What could go wrong? What specifically requires human judgment? Give every identified risk its own review question, including the potential impact. List other decisions needing review here too. -->
 
-- [Concrete question with a link to the relevant change]
+- [One question for the reviewer with a link to the relevant change]
 
 <!-- Replace the issue number or remove this line if it does not apply. -->
 Closes #[issue number]
