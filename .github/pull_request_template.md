@@ -1,32 +1,50 @@
-## Summary
+## What Changed and Why
 
-<!-- In one or two sentences, give the context, explain the problem and its impact, and say how this PR resolves it. -->
+<!-- Use one short bullet per point. Replace the placeholders and remove the issue link if it doesn't apply. -->
 
-<!-- Link the issue with “Closes #123” when applicable. -->
+- [Give the context, problem, and proposed solution in one or two sentences.]
+- Closes #[issue number]
 
-## Changes
+### Changes
 
-<!-- What new behavior exists? List the high-level changes people will notice. Link to details instead of repeating them. -->
+<!-- What new behavior exists? Focus on outcomes and link to details. -->
 
 - [High-level change]
 
-## Assumptions and Decisions
+### Assumptions
 
-<!-- What assumptions were made? What decisions were introduced? Call out the important trade-offs and why you chose this approach. -->
+<!-- What assumptions were made? -->
 
-- **Assumptions**
-- **Decisions**
+- [What you relied on and how it affects the change]
 
-## Risks
+### Decisions
 
-<!-- What could go wrong? Identify the most likely failure or regression, who it affects, and any mitigation. -->
+<!-- What decisions were introduced? -->
 
-## Validation
+- [Choice, rationale, and any important trade-off]
 
-<!-- What evidence supports correctness? Summarize the outcome in one or two sentences. List checks beyond CI, observed results, and any gaps. Link evidence where useful. If nothing else was checked, say so and remove the bullet. -->
+## Validation and Follow-Up
 
-- [Check performed and observed result]
+### Checks Completed
 
-## Human Review
+<!-- What evidence supports correctness? Include checks beyond CI. If none, say so. -->
 
-<!-- What specifically requires human judgment? Ask a concrete question and point to the relevant file, example, or decision. If none, say so. -->
+- [Check performed, observed result, and link to evidence if useful]
+
+### Risks
+
+<!-- What could go wrong? -->
+
+- [Possible failure, impact, and mitigation]
+
+### Checks Remaining
+
+<!-- Distinguish unverified behavior from checks that passed. -->
+
+- [What still needs checking, when, and why]
+
+### Human Review
+
+<!-- What specifically requires human judgment? -->
+
+- [Concrete question with a link to the relevant change]
