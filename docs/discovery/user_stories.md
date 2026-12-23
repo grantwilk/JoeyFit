@@ -29,7 +29,7 @@ The pilot should feel polished from the first invitation through the first progr
 | T15 | Receive activities tailored to my goals, progress, and trainer’s guidance | Follow a personalized plan without designing it myself. |
 | T6 | Know what to do next, how to do it, and why it matters | Train independently between conversations with my trainer. |
 | T7 | Report what I did and share supporting evidence when appropriate | Give my trainer a clear picture of my effort with minimal recordkeeping. |
-| T8 | Get a timely reminder when something is outstanding | Follow through on a commitment I might otherwise forget. |
+| T8 | Get a notification with my plan for the day and a follow-up reminder if an activity or its evidence is still outstanding | Follow through without having to remember to check the plan. |
 | T9 | See what I missed and how to resume | Get back on track after an interruption. |
 | T5 | See how my progress compares with my goal and why my plan has changed | Understand what to keep doing and where to focus next. |
 | T16 | Report pain, fatigue, or an injury and update the same training limits as my trainer | Keep upcoming activities consistent with my current limitations. |
@@ -48,6 +48,7 @@ The pilot should feel polished from the first invitation through the first progr
 | R11 | Inspect and override an automatically planned activity when needed | Correct an unsuitable recommendation without approving every activity by hand. |
 | R12 | Update the same training limits as the trainee and see their changes | Keep generated activities, scheduled work, and manual changes within current limits. |
 | R15 | Pause or resume the trainee’s program and see when they do the same | Keep scheduled activities and reminders aligned with the break. |
+| R8 | Choose which events, such as missed activities or milestones reached, trigger immediate notifications and which appear in a daily or weekly summary | Know when to follow up or offer encouragement without checking for updates. |
 | R3 | Compare planned activities with reported results, gaps, and obstacles | Spot patterns and decide where support would help most. |
 | R4 | Review the evidence behind each reported activity | Recognize achievements and discuss anything that needs clarification. |
 | R14 | Accept, question, or reject evidence and explain why | Resolve discrepancies and make the next step clear. |
@@ -82,7 +83,6 @@ The pilot should feel polished from the first invitation through the first progr
 | ID | As a trainer, I want to… | So I can… |
 | --- | --- | --- |
 | R7 | See which activities the trainee rescheduled and what changed in the plan | Distinguish a change of plans from a missed activity and adjust upcoming work if needed. |
-| R8 | Choose which training events trigger notifications and which to include in a daily or weekly summary | Decide when to offer feedback or celebrate a milestone without checking for updates. |
 | R13 | Recognize a prolonged absence and reassess the starting point with the trainee | Help them return with a realistic plan. |
 
 ### Supporter
