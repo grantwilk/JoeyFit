@@ -1,5 +1,5 @@
 # Fitness Pyramid
 
-A five-level fitness program with daily guidance and weekly coaching.
+Daily guidance and weekly coaching for a trainee working toward HYROX.
 
-Start with the [users and stories](docs/user-stories.md) or review the [program requirements](docs/requirements.md).
+[Actors](docs/actors.md) · [User Stories](docs/user_stories.md)
