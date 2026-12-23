@@ -22,6 +22,14 @@ These stories describe what each [actor](actors.md) needs across different fitne
 | T7 | Report what I did and share supporting evidence when appropriate | Give my trainer a clear picture of my effort with minimal recordkeeping. |
 | T8 | Get a timely reminder when something is outstanding | Follow through on a commitment I might otherwise forget. |
 | T9 | See what I missed and how to resume | Get back on track after an interruption. |
+| T10 | Reschedule an activity when my plans change and see how it affects upcoming training | Adjust to a disruption before I miss a commitment. |
+
+### Sharing Progress
+
+| ID | As a trainee, I want to… | So I can… |
+| --- | --- | --- |
+| T11 | Choose who can follow my progress, what they can see, and when to stop sharing | Invite encouragement while keeping personal details and coaching conversations private. |
+| T12 | See who cheered me on and which effort they recognized | Feel supported even when my next milestone is a long way off. |
 
 ## Trainer
 
@@ -33,6 +41,14 @@ These stories describe what each [actor](actors.md) needs across different fitne
 | R4 | Review the evidence behind each reported activity | Recognize achievements and discuss anything that needs clarification. |
 | R5 | Use demonstrated progress and the trainee's feedback to decide when to advance, maintain, or revisit earlier work | Keep the challenge appropriate as their abilities change. |
 | R6 | Offer encouragement, give feedback, and revise the plan with the trainee | Help them stay motivated and work through setbacks. |
+| R7 | See which activities the trainee rescheduled and what changed in the plan | Distinguish a change of plans from a missed activity and adjust upcoming work if needed. |
+
+## Supporter
+
+| ID | As a supporter, I want to… | So I can… |
+| --- | --- | --- |
+| S1 | See the activities and milestones the trainee chooses to share with me | Follow their progress without asking them for updates. |
+| S2 | Give kudos to a shared activity or milestone in one step | Celebrate everyday effort as well as major achievements. |
 
 ## Developer
 
@@ -40,4 +56,7 @@ These stories describe what each [actor](actors.md) needs across different fitne
 | --- | --- | --- |
 | D1 | Detect and resolve service failures | Keep training and coaching dependable. |
 | D2 | Support different goals, schedules, and measures of progress | Let trainers adapt their programs without needing a software change. |
-| D3 | Understand what drives operating costs | Keep the platform affordable as usage changes. |
+| D3 | Track and minimize the cost of running the platform | Keep it affordable as more people use it. |
+| D4 | Use tools and infrastructure that AI coding agents can inspect, change, and test | Delegate most development and routine maintenance while retaining oversight. |
+| D5 | Automate routine operations and flag exceptions that need my judgment | Keep the platform running with minimal hands-on work. |
+| D6 | Verify that changes still let each role carry out its tasks | Improve one part of the platform without disrupting another. |
