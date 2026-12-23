@@ -20,4 +20,4 @@ A shared record gives both people a starting point for coaching. The trainer can
 - Trainers can offer informed, personal guidance without overseeing every activity.
 - Developers can support different training programs while keeping the platform reliable and affordable to run.
 
-Explore the [actors](actors.md) and their [user stories](user_stories.md).
+Explore the [actors and their user stories](user_stories.md).
