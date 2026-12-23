@@ -2,15 +2,15 @@
 
 ## Trainee
 
-The trainee is the person working toward a major fitness goal. They need guidance and accountability that fit around their personal life and other commitments.
+The trainee is working toward a fitness goal with a trainer who invites them to the platform. They need guidance and accountability that fit around their personal life and other commitments.
 
 ## Trainer
 
-The trainer guides the trainee toward their goal. They need to understand the trainee's progress and challenges so they can adapt the training plan and offer support.
+The trainer brings an existing coaching relationship to the platform and guides the trainee toward their goal. They need to understand the trainee's progress and challenges so they can adapt the training plan and offer support.
 
 ## Supporter
 
-The supporter is someone the trainee chooses to share progress with. They follow the trainee’s efforts and offer encouragement along the way.
+A supporter is someone the trainee invites to follow their progress. They follow the trainee’s efforts and offer encouragement along the way.
 
 ## Developer
 
