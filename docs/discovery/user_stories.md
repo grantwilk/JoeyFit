@@ -42,6 +42,7 @@ These stories describe what each [actor](actors.md) needs across different fitne
 | R5 | Use demonstrated progress and the trainee's feedback to decide when to advance, maintain, or revisit earlier work | Keep the challenge appropriate as their abilities change. |
 | R6 | Offer encouragement, give feedback, and revise the plan with the trainee | Help them stay motivated and work through setbacks. |
 | R7 | See which activities the trainee rescheduled and what changed in the plan | Distinguish a change of plans from a missed activity and adjust upcoming work if needed. |
+| R8 | Choose which training events trigger notifications and which to include in a daily or weekly summary | Decide when to offer feedback or celebrate a milestone without checking for updates. |
 
 ## Supporter
 
@@ -49,6 +50,7 @@ These stories describe what each [actor](actors.md) needs across different fitne
 | --- | --- | --- |
 | S1 | See the activities and milestones the trainee chooses to share with me | Follow their progress without asking them for updates. |
 | S2 | Give kudos to a shared activity or milestone in one step | Celebrate everyday effort as well as major achievements. |
+| S3 | Get notifications about progress the trainee shares with me, such as a completed activity or a new level, right away or in a daily or weekly summary | Choose when to cheer them on without checking for updates. |
 
 ## Developer
 
