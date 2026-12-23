@@ -1,18 +1,12 @@
 # User Stories
 
-The first milestone supports **one trainer and one trainee who already work together**. The [trainer](actors.md) invites the trainee. They can discuss goals, limitations, and progress outside the platform and record only what the plan needs. There is no independent trainee signup or trainer search.
+Each story belongs to one [project milestone](milestones.md). Stories are grouped by [actor](actors.md) within each milestone.
 
-## Priorities
+## M1 Foundational Development
 
-| Priority | Scope |
-| --- | --- |
-| [P0](#p0-private-pilot) | Deliver a complete, dependable training and review cycle for one pair. |
-| [P1](#p1-extensions) | Add flexibility and invite supporters. Consider additional trainer–trainee pairs if the pilot warrants it. |
-| [P2](#p2-governance-and-data-controls) | Expand governance and self-service controls for personal information. |
+[Milestone overview](milestones.md#m1-foundational-development)
 
-Production scaling is a separate decision if the platform grows beyond private use.
-
-## P0 Private Pilot
+The trainer invites a trainee they already coach. They can discuss goals, limitations, and progress outside the platform and record only what the plan needs. There is no independent trainee signup or trainer search.
 
 ### Experience for Both Roles
 
@@ -71,7 +65,9 @@ The pilot should feel polished from the first invitation through the first progr
 | D6 | Verify that changes still let each role carry out its tasks | Improve one part of the platform without disrupting another. |
 | D7 | Restore interrupted services and recover training records | Preserve progress without asking people to reconstruct their history. |
 
-## P1 Extensions
+## M2 Extensions
+
+[Milestone overview](milestones.md#m2-extensions)
 
 ### Trainee
 
@@ -103,7 +99,9 @@ The pilot should feel polished from the first invitation through the first progr
 | --- | --- | --- |
 | D2 | Support different goals, schedules, and measures of progress | Let trainers adapt their programs without needing a software change. |
 
-## P2 Governance and Data Controls
+## M3 Governance and Scaling
+
+[Milestone overview](milestones.md#m3-governance-and-scaling)
 
 ### Trainee
 
