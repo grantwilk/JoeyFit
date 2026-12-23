@@ -1,8 +1,8 @@
 ## What Changed
 
-<!-- Introduce the problem and how this PR addresses it in one sentence. Use one short sentence per bullet below, with one topic per bullet. -->
+<!-- Aim for two sentences. Give the context and problem first, then explain how this PR addresses it. Use one short sentence per bullet below, with one topic per bullet. -->
 
-[One-sentence introduction.]
+[Brief summary]
 
 ### Changes
 
