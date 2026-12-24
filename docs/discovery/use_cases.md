@@ -116,66 +116,72 @@ A proposed weekly digest would summarize outstanding activities and scheduled wo
 
 ### Starting Conditions
 
-- The trainer and trainee have agreed on commitments for the review period.
-- The trainer can see the plan and any submitted reports.
+- The program has a recurring weekly check-in schedule.
 
 ### Main Path
 
-1. The trainer compares planned work with reported results and checks outstanding decisions.
-2. The trainer reviews the evidence against the agreed criteria.
-3. The pair discuss progress, setbacks, and changes in circumstances.
-4. The trainer recognizes progress and confirms or revises the plan.
+1. At check-in time, the platform compares completed work with planned work and highlights trends and gaps.
+2. The platform sends both people a phone notification that their weekly summary is ready.
+3. The trainee sees the upcoming schedule first, followed by a recap of the past week.
+4. The trainer sees the past week’s results first, followed by the upcoming plan.
+5. The trainer checks workout evidence and decides whether to approve reported activities.
+6. The trainer uses the summary to decide when to contact the trainee or adjust the plan.
 
 ### Other Paths
 
 | Condition | Response |
 | --- | --- |
-| Evidence is unclear. | The trainer explains what is missing. The trainee can amend the original report for another review. |
-| No reports were submitted. | The pair establish whether work was missed, paused, or completed but unreported. |
-| The evidence supports a level change. | The trainer evaluates progression in USECASE-5 or regression in USECASE-9. |
+| The trainer takes no action. | Training continues without a formal sign-off. Pending decisions appear in each weekly summary until resolved. |
+| A decision arises between check-ins. | The trainer can review evidence, approve activities, or change levels at any time. |
+| Evidence is unclear. | The trainer explains what is missing. The trainee can amend the original report. |
+| A level change may be appropriate. | The trainer considers advancement under USECASE-5 or regression under USECASE-9. |
 
 ### Outcome
 
-- The trainee knows what to continue or change.
-- Both people know which decisions still need evidence.
+- The trainee knows what to expect this week.
+- The trainer sees only the results, evidence, and decisions needed to judge whether to intervene.
 
 ### Related Stories
 
-- [Trainee](user_stories.md#trainee): STORY-TRAINEE-4, STORY-TRAINEE-5, STORY-TRAINEE-18
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-6, STORY-TRAINER-14, STORY-TRAINER-16
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-3, STORY-TRAINEE-5, STORY-TRAINEE-18
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-6, STORY-TRAINER-8, STORY-TRAINER-14, STORY-TRAINER-16
 
 ## USECASE-5: Complete a Level
 
 ### Starting Conditions
 
 - The current level has defined completion criteria.
-- The trainer is reviewing the trainee’s readiness to advance.
 
 ### Main Path
 
-1. The trainer checks each criterion against the relevant measurements, activities, or assessments.
-2. The trainer verifies that earlier foundations still meet their maintenance criteria.
-3. The trainer confirms completion and explains what the trainee has achieved.
-4. If the next level is ready, the trainer authorizes progression and explains the new expectations.
+1. The platform checks the criteria as results and trainer approvals arrive.
+2. When the last criterion is satisfied, the platform immediately notifies the trainer that the trainee is eligible to advance.
+3. The trainer verifies the evidence and checks that earlier foundations still hold.
+4. The trainer confirms the next level is ready and promotes the trainee.
+5. The platform celebrates the achievement with a personal highlight, such as a statistic showing how far the trainee has come.
+6. The platform introduces the next level and explains how expectations change.
+7. The platform replans the rest of the week and sends the trainee a revised schedule.
 
 ### Other Paths
 
 | Condition | Response |
 | --- | --- |
-| A criterion remains unmet. | The trainee stays at the current level and learns what remains to be demonstrated. |
+| An activity needs approval. | The platform alerts the trainer when the trainee submits it. The activity counts once approved. |
+| A criterion remains unmet. | The trainer can grant credit for that criterion without changing the rule or the reported results. |
 | An earlier foundation has lapsed. | The trainer reassesses that foundation using USECASE-9. |
-| The next level is incomplete or absent. | The trainer checks the program target. If it remains unmet, the trainer must prepare the next level before promotion. |
+| The next level is unfinished or promotion is pending. | The platform continues following the current level’s workout guidance. The weekly summary flags the pending decision. |
 | The program target appears satisfied. | The trainer evaluates program completion separately in USECASE-10. |
 
 ### Outcome
 
-- The trainee knows which criteria they have met.
-- The current level changes only with trainer approval.
+- The trainee never needs to request promotion.
+- Only the trainer can promote the trainee to a prepared level.
+- The previous level’s maintenance criteria take effect upon promotion.
 
 ### Related Stories
 
-- [Trainee](user_stories.md#trainee): STORY-TRAINEE-1, STORY-TRAINEE-2, STORY-TRAINEE-5
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-2, STORY-TRAINER-4, STORY-TRAINER-5
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-1, STORY-TRAINEE-2, STORY-TRAINEE-3, STORY-TRAINEE-5
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-2, STORY-TRAINER-4, STORY-TRAINER-5, STORY-TRAINER-8, STORY-TRAINER-16
 
 ## USECASE-6: Maintain Earlier Levels
 
@@ -253,7 +259,8 @@ A proposed weekly digest would summarize outstanding activities and scheduled wo
 1. Either person pauses the program using the shared controls.
 2. The platform suspends training obligations and reminders while preserving progress toward each criterion.
 3. When the pair agree to resume, either person resumes the program.
-4. The platform continues the plan from the point of interruption using current training limits.
+4. The platform replans from the point of interruption using current training limits.
+5. The trainee receives a revised schedule for the rest of the week.
 
 ### Other Paths
 
@@ -285,7 +292,8 @@ A proposed weekly digest would summarize outstanding activities and scheduled wo
 2. If the foundation has lapsed, the trainer selects the earlier level to revisit and explains why.
 3. The trainer identifies which prior results still count and what the trainee must demonstrate again.
 4. The platform adapts upcoming work to the selected level and current restrictions.
-5. Once the foundation is restored, the trainer reassesses readiness to advance using USECASE-5.
+5. The trainee receives a revised schedule for the rest of the week.
+6. Once the foundation is restored, the trainer reassesses readiness to advance using USECASE-5.
 
 ### Other Paths
 
