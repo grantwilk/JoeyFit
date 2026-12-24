@@ -16,7 +16,7 @@
 | Training Guidance | The trainer’s instructions for generating workouts at a given level. Guidance can range from a broad objective to specific exercises and restrictions. |
 | Workout | A scheduled session of one or more exercises that the platform generates from the trainer’s guidance. One workout can advance the current level and maintain earlier ones. |
 | Exercise | An individual movement or physical task within a workout, such as a squat or a walk. Its prescription can specify sets, repetitions, weight, time, or distance. |
-| Activity | A task the trainer assigns specifically to satisfy a level’s completion criterion. Obtaining clearance and completing a practice race are both activities, even though only one involves exercise. |
+| Activity | A task the trainer assigns specifically to satisfy a level’s completion criterion. A trainer might count running a practice race toward the workout schedule while treating race registration as a separate task. |
 
 ## Evaluation
 
@@ -35,4 +35,4 @@
 | Progression | The trainer’s decision to advance the trainee to a higher level. The trainer judges whether the trainee meets the current level’s completion criteria and maintains earlier foundations. |
 | Regression | The trainer’s decision to move the trainee back to an earlier level to rebuild a foundation. Past results remain on record, and the trainer determines what the trainee must demonstrate again. |
 | Pause | An agreed break that either the trainer or trainee can put into effect. Scheduled obligations and reminders stop, and the trainee resumes where they left off without losing progress. |
-| Program Completion | The program ends when the trainer confirms completion of the final level. A new program can start from the trainee’s current abilities and focus on maintaining them. |
+| Program Completion | The trainer must confirm the target criteria are met before ending the program, even after the last defined level. A new program can focus on maintaining the result. |
