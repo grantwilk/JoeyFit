@@ -98,7 +98,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Notification Options
 
-A proposed weekly digest would summarize outstanding activities and scheduled work. A training-day notification could preview upcoming sessions. The optional same-day reminder for unfinished work belongs to M2.
+The weekly summary in USECASE-4 covers outstanding activities and scheduled work. A training-day notification could preview upcoming sessions. The optional same-day reminder for unfinished work belongs to M2.
 
 ### Outcome
 
