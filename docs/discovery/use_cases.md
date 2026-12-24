@@ -13,7 +13,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 ### Main Path
 
 1. The trainer and trainee describe the starting state and agree on a target state. The target can be a sustainable routine, an achievement, or both.
-2. The trainer specifies how to verify the target. If the criteria are too vague to assess, the platform prompts the trainer to clarify them before approval.
+2. The trainer specifies how to verify the target using measurable rules or trainer judgment. If the criteria are too vague to assess, the platform prompts the trainer to clarify them before approval.
 3. The platform proposes levels and criteria. The trainer reviews the proposal and can add, change, or remove levels throughout the program.
 4. For the first level, the trainer defines its purpose, completion criteria, and any maintenance criteria. They assign any required activities and specify whether to generate workouts and what guidance to follow.
 5. The trainer approves the first level.
@@ -24,7 +24,9 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 | --- | --- |
 | The trainer prefers to plan manually. | The trainer defines the levels directly or uses only selected parts of the proposal. |
 | The trainer chooses how far ahead to plan. | The trainer can define only the first level, outline later levels, or prepare the entire program. A trainee can advance only to a level the trainer has defined and approved. |
-| The trainer revises an active criterion. | The platform preserves history and counts prior work that meets the revised criterion. Removing a criterion ends the obligation without deleting results. |
+| An edit removes the current level or changes earlier foundations. | The trainer confirms the active level and applicable maintenance before the change takes effect. The platform preserves history and replans affected future work. |
+| A criterion needs human judgment. | The trainer specifies what to observe, such as whether a movement meets agreed technique standards. Automatic evaluation requires a measurable rule. |
+| The trainer revises an active criterion. | The platform preserves history and counts prior work that meets the revised criterion. Removing a criterion ends the obligation without deleting results. The platform updates affected future work. |
 
 ### Outcome
 
@@ -84,20 +86,23 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 1. The weekly summary in USECASE-4 shows scheduled workouts, outstanding activities, and time estimates. The trainee can see detailed plans for the next three days.
 2. The platform generates any scheduled workouts using the trainer’s guidance and current restrictions. It combines applicable maintenance work into the same sessions.
 3. The trainee follows each applicable path below. Workouts and activities can occur independently or in the same week.
-4. The trainer reviews reported results, evidence, and gaps. The trainee can see the trainer’s decision and explanation.
+4. The platform credits a workout as soon as the trainee reports completion with the required evidence. The trainer can inspect unusual results.
 
 ### Other Paths
 
 | Condition | Response |
 | --- | --- |
 | A workout is scheduled. | The workout notification gives the day’s plan and may preview upcoming sessions. The trainee reviews exercise guidance as needed and submits one report with evidence after the workout. |
-| A workout or its evidence is still outstanding later that day. | The trainee can receive one optional reminder. |
+| The trainee completes only part of a workout. | The workout counts as reported. The trainee can mention partial work in an optional note without logging individual exercises. |
+| A temporary limit changes. | Either person can set the limit. The platform revises affected workouts for that period. If training needs to stop, the pair discuss a pause outside the platform under USECASE-8. |
+| A generated workout is unsuitable. | The trainer can replace or adjust it within current limits without reviewing every workout. |
+| A workout or its evidence is still outstanding later that day. | In M2, the trainee can receive one optional reminder. |
 | A trainer-assigned activity is outstanding. | The trainee sees it until they can complete it, then submits an explanation or evidence for trainer review. A pending activity alone does not trigger daily workout reminders. |
-| The trainee reports meeting a criterion. | The trainer can receive an immediate alert or review the report in the weekly summary. The same process applies to level and program criteria. |
+| The trainee reports meeting a criterion. | The report requires trainer approval. The trainer can receive an immediate alert or review the report in the weekly summary. The same process applies to level and program criteria. |
 | No workout is scheduled. | The trainee receives no workout notification and accrues no missed workout. If no activity is due either, no report is required. |
 | A commitment is missed or performance falls below an agreed target. | The platform respects notification limits when explaining the gap and how to recover. The trainer decides whether the program needs to change. |
 | The trainee spots a mistake after submission. | In M2, the trainee can correct the original report or update its evidence. |
-| A submission fails. | The platform explains how to recover so the trainee can distinguish a delivery failure from a missed commitment. |
+| Automation fails. | The platform identifies the affected work and offers a way to retry it. USECASE-7 covers failures that prevent completion or reporting. |
 
 ### Outcome
 
@@ -108,8 +113,8 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Related Stories
 
-- [Trainee](user_stories.md#trainee): STORY-TRAINEE-3, STORY-TRAINEE-6, STORY-TRAINEE-7, STORY-TRAINEE-8, STORY-TRAINEE-15, STORY-TRAINEE-18, STORY-TRAINEE-21, STORY-TRAINEE-26, STORY-TRAINEE-27, STORY-TRAINEE-32, STORY-TRAINEE-35
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-5, STORY-TRAINER-8, STORY-TRAINER-10, STORY-TRAINER-12, STORY-TRAINER-14, STORY-TRAINER-24, STORY-TRAINER-28
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-3, STORY-TRAINEE-6, STORY-TRAINEE-7, STORY-TRAINEE-8, STORY-TRAINEE-15, STORY-TRAINEE-16, STORY-TRAINEE-18, STORY-TRAINEE-21, STORY-TRAINEE-26, STORY-TRAINEE-27, STORY-TRAINEE-32, STORY-TRAINEE-35
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-5, STORY-TRAINER-8, STORY-TRAINER-10, STORY-TRAINER-11, STORY-TRAINER-12, STORY-TRAINER-14, STORY-TRAINER-24, STORY-TRAINER-28
 
 ## USECASE-4: Conduct a Weekly Review
 
@@ -123,7 +128,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 2. The platform sends both people a phone notification that their weekly summary is ready.
 3. The trainee sees the upcoming schedule first, followed by a recap of the past week.
 4. The trainer sees the past week’s results first, followed by the upcoming plan.
-5. The trainer checks workout evidence and decides whether to approve outstanding reports of completed activities or criteria.
+5. The trainer checks anomalies and decides whether to approve pending activity and criterion reports.
 6. The trainer uses the summary to decide when to contact the trainee or adjust the plan.
 
 ### Other Paths
@@ -132,7 +137,9 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 | --- | --- |
 | The trainer takes no action. | Training continues without a formal sign-off. Pending decisions appear in each weekly summary until resolved. |
 | A decision arises between check-ins. | The trainer can review evidence, approve activities, or change levels at any time. |
-| Evidence is unclear. | The trainer explains what is missing. In M2, the trainee can amend the original report. |
+| Evidence is unclear. | The pair discuss it outside the platform. In M2, the trainee can correct the original report. |
+| A credited workout did not happen. | The trainer removes the reported workout. It no longer counts toward any criterion. |
+| The trainer rejects a pending criterion report. | The criterion returns to unmet. The trainer gives feedback outside the platform. |
 | A level change may be appropriate. | The trainer considers advancement under USECASE-5 or regression under USECASE-9. |
 
 ### Outcome
@@ -153,9 +160,9 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Main Path
 
-1. The platform checks the criteria as results and trainer approvals arrive.
+1. The platform applies measurable rules to recorded results. The trainer evaluates criteria that require judgment and approves or rejects trainee claims.
 2. When all level criteria are satisfied, the platform shows the trainer that the trainee is eligible to advance.
-3. The trainer verifies the evidence and checks that earlier foundations still hold.
+3. The trainer confirms readiness and checks that earlier foundations still hold.
 4. The trainer confirms the next level is ready and promotes the trainee.
 5. The platform celebrates the achievement with a personal highlight, such as a statistic showing how far the trainee has come.
 6. The platform introduces the next level and explains how expectations change.
@@ -226,7 +233,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Main Path
 
-1. The platform marks a scheduled workout missed if required evidence is absent at the end of the day.
+1. The platform marks a workout missed at day’s end if the required submission is missing and no confirmed platform failure prevented it.
 2. The next day’s status update acknowledges the miss and points to the next scheduled workout. On training days, this feedback appears in the workout notification.
 3. The trainee continues with the existing schedule. Missed workouts do not roll over automatically.
 4. The trainer reviews the pattern and decides whether to intervene.
@@ -238,7 +245,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 | Misses form a pattern. | The platform calls out the pattern directly and suggests how to resume. Notification limits still apply. |
 | Required evidence arrives after the deadline. | The workout remains missed in M1. In M2, the trainee can submit late evidence for credit against the original workout. |
 | The trainee anticipates a scheduling conflict. | In M2, the trainee can reschedule before missing the workout. |
-| A submission failed. | The platform identifies the failure and helps the trainee recover the submission. |
+| A confirmed platform failure prevents training or reporting on time. | The affected automation can be rerun. The failure triggers no missed workout, loss of progress, or negative feedback, even if recovery takes until the next day. |
 | Work was reported but performance fell below target. | Feedback identifies the shortfall while preserving the completed work. |
 | The trainee does not respond. | Automated follow-up stops at the notification limit. Further follow-up belongs to the trainer. |
 
@@ -330,7 +337,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Main Path
 
-1. The trainer reviews reported criteria through the same process used for levels in USECASE-3 and USECASE-4.
+1. The trainer checks target criteria using the same evaluation rules as level criteria in USECASE-5.
 2. Once all target criteria are satisfied, the trainer closes the program.
 3. The platform immediately stops generating workouts, tracking obligations, sending reminders, and issuing weekly summaries.
 4. The platform celebrates completion on a larger scale than a level promotion and gives the trainee a unique reward.
