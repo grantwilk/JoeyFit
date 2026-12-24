@@ -22,7 +22,7 @@ The trainee is working toward a fitness goal with a trainer who invites them to 
 | T14 | Join only through my existing trainer’s invitation | Start my program without a separate signup or trainer search. | [M1] |
 | T15 | Receive activities tailored to my goals, progress, and trainer’s guidance | Follow a personalized plan without designing it myself. | [M1] |
 | T16 | Report pain, fatigue, or an injury and update the same training limits as my trainer | Keep upcoming activities consistent with my current limitations. | [M1] |
-| T17 | Pause or resume training and see when my trainer does the same | Keep my history without accumulating missed activities during an agreed break. | [M1] |
+| T17 | Use the same pause and resume controls as my trainer and see the current program status | Keep my history without accumulating missed activities when either of us pauses training. | [M1] |
 | T18 | See my trainer’s decision and explanation, correct a report, or add evidence | Resolve questions without logging the activity twice. | [M1] |
 | T19 | Review and manage access to my personal information | Understand who can use it and change those permissions. | [M3] |
 | T20 | Export or delete my personal information | Keep a copy of my history or remove it when I leave. | [M3] |
@@ -50,7 +50,7 @@ The trainer brings an existing coaching relationship to the platform and guides 
 | R12 | Update the same training limits as the trainee and see their changes | Keep generated activities, scheduled work, and manual changes within current limits. | [M1] |
 | R13 | Recognize a prolonged absence and reassess the starting point with the trainee | Help them return with a realistic plan. | [M2] |
 | R14 | Accept, question, or reject evidence and explain why | Resolve discrepancies and make the next step clear. | [M1] |
-| R15 | Pause or resume the trainee’s program and see when they do the same | Keep scheduled activities and reminders aligned with the break. | [M1] |
+| R15 | Use the same pause and resume controls as my trainee and see the current program status | Keep activities and reminders in sync when either of us pauses or resumes training. | [M1] |
 | R16 | See changes, missing evidence, and pending decisions together | Focus my review on what needs attention without opening every activity. | [M1] |
 | R17 | Use consistent, clearly labeled controls to review and update plans without reentering information | Finish routine coaching tasks in a few steps with minimal reading. | [M1] |
 
