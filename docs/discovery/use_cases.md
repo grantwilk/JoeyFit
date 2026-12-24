@@ -4,6 +4,8 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ## USECASE-1: Establish a Program
 
+The trainer and trainee agree on a starting point, a target, and how to recognize success. The trainer builds or refines the program and approves the first level so training can begin once the trainee joins.
+
 ### Starting Conditions
 
 - The trainer is preparing a program for an existing trainee.
@@ -40,6 +42,8 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ## USECASE-2: Onboard a Trainee
 
+The trainer invites someone they already coach, and the pair confirm the information needed to personalize training. The trainee sets up access and notifications so they can follow the plan as soon as the first level is ready.
+
 ### Starting Conditions
 
 - The trainer and trainee already work together.
@@ -72,6 +76,8 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 - [Trainer](user_stories.md#trainer): STORY-TRAINER-9, STORY-TRAINER-12
 
 ## USECASE-3: Follow a Training Week
+
+The trainee reviews the week’s commitments, completes any scheduled workouts and assigned activities, and reports progress. The trainer reviews the results and decides whether to continue at the current level, advance, or revisit an earlier one.
 
 ### Starting Conditions
 
