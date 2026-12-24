@@ -24,7 +24,9 @@ erDiagram
     CRITERION ||--o{ CONTRIBUTION : counts
 ```
 
-A trainer can plan before the invited trainee joins. The relationship holds the trainer account and an optional trainee account until acceptance. Each trainer and trainee pair has a separate relationship that scopes access to its programs. A trainee has one trainer at a time.
+A trainer can plan before the invited trainee joins. The diagram shows the original trainer and the trainee who accepted the invitation, if any. Each pair has a separate relationship. A trainee has one active trainer at a time.
+
+The relationship records each participant’s departure separately. Historical account links identify who participated. [Access rules](authentication.md#access-by-role) determine who can still see the records.
 
 ## Records and Ownership
 
@@ -53,7 +55,7 @@ Each report identifies the workout, activity, or criterion it addresses in the s
 | --- | --- |
 | Workout with required evidence | The backend records the report and workout credit together. Retrying the same submission returns the original result. |
 | Assigned activity or criterion claim | The claim stays pending until the trainer approves it. Rejecting the claim leaves unrelated workout credit intact. |
-| Approved substitution | An on-time report prevents an automatic miss while review is pending. Once the trainer approves the activity, the same effort can satisfy the activity and the scheduled workout. It counts once toward attendance. |
+| Trainer-authorized substitute | An on-time report prevents an automatic miss while review is pending. Once the trainer approves the activity, the same effort can satisfy the activity and the scheduled workout. It counts once toward attendance. |
 
 Weekly reviews match reports to obligations by identifier. Progress uses the day the work took place in the program’s time zone. Deadlines use the submission time. Recovery preserves the original day of work.
 
@@ -65,7 +67,8 @@ Weekly reviews match reports to obligations by identifier. Progress uses the day
 | The trainer removes an invalid workout. | Totals exclude the effort. The scheduled obligation and trainer decision remain on record. |
 | Training pauses. | The pause has a start and an optional end. Paused time contributes neither qualifying days nor misses. |
 | The trainee changes levels. | The trainer’s decision triggers a revised schedule. Prior results remain available even when a foundation must be rebuilt. |
-| The trainer closes a program. | Obligations end. The trainee retains access to the program and its evidence. |
+| The trainer closes a program. | Obligations end. Both participants retain [access to completed programs](authentication.md#access-by-role). |
+| The last participant leaves. | The backend invalidates outstanding invitations and removes the orphaned programs, their scheduled work, records and evidence files. |
 
 ## Consistency Rules
 
