@@ -1,60 +1,77 @@
 # Program Use Cases
 
-These use cases follow one trainer and trainee who already work together. Their example program starts with Health Foundation and Routine. Other programs can use different levels. Program setup and onboarding can happen in either order or together.
+Program setup and trainee onboarding can happen in either order or together. Training can begin once the trainee has joined and the trainer has approved the first level.
 
 ## UC-1 — Establish a Program
 
-**Objective** — Turn a shared understanding of the trainee’s starting state and target state into a program the trainer can approve.
+**Starting conditions** — The trainer is preparing a program for someone they coach. The trainee can contribute before or during planning, including outside the platform.
 
-1. The pair discuss the trainee’s fitness, limitations, equipment, schedule, and motivation. The trainee wants to get in shape and eventually complete a fitness event.
-2. The platform asks how the pair will know the trainee is “in shape.” The trainer cannot finalize the target with that phrase alone. They agree that an official finish result will demonstrate completion of the chosen event.
-3. The platform proposes levels and criteria. The trainer reviews the proposal, defines Health Foundation in detail, and leaves Routine as an outline.
-4. For Health Foundation, the trainer requires two activities, completing an assessment and obtaining clearance to begin training. They specify no workouts and approve the first level.
+**Main path**
 
-**Outcome** — The program has a verifiable target and a first level ready to use. A program focused on consistency could instead use a measurable routine as its target.
+1. The trainer and trainee describe the starting state and agree on a target state. The target can be a sustainable routine, an achievement, or both.
+2. The trainer specifies how to verify the target. If the criteria are too vague to assess, the platform prompts the trainer to clarify them before approval.
+3. The platform proposes levels and criteria. The trainer reviews the proposal and can add, change, or remove levels.
+4. For the first level, the trainer defines its purpose, completion criteria, and any maintenance criteria. They assign any required activities and specify whether to generate workouts and what guidance to follow.
+5. The trainer approves the first level.
 
 **Other paths**
 
-- The trainer can plan manually, define only the first level, or prepare the entire program. They can add, edit, or remove levels later.
-- Completing the last defined level does not establish that the trainee met the program target. The trainer checks the target criteria separately.
-- If Routine is still an outline, the trainer must finish defining it before promoting the trainee.
+| Condition | Response |
+| --- | --- |
+| The trainer prefers to plan manually. | The trainer defines the levels directly or uses only selected parts of the proposal. |
+| The trainer chooses how far ahead to plan. | The trainer can define only the first level, outline later levels, or prepare the entire program. A trainee can advance only to a level the trainer has defined and approved. |
+| The trainer revises an active criterion. | The platform preserves history and counts prior work that meets the revised criterion. Removing a criterion ends the obligation without deleting results. |
 
-**Related stories** — [T1, T13](user_stories.md#trainee) and [R1, R2, R5, R10](user_stories.md#trainer).
+**Outcome** — The program has a verifiable target and an approved starting level. Completing the last level defined so far does not automatically complete the program. The trainer evaluates the target criteria separately.
+
+**Related stories** — [T1, T13](user_stories.md#trainee) and [R1, R2, R5, R9, R10](user_stories.md#trainer).
 
 ## UC-2 — Onboard a Trainee
 
-**Objective** — Connect the pair without requiring either person to repeat an earlier conversation.
+**Starting conditions** — A trainer and trainee already work together. The trainer can invite the trainee at any stage of planning.
 
-1. The trainer invites the trainee. They may already have recorded details the trainee provided outside the platform.
-2. The trainee confirms those details or adds missing context. The trainer can review and edit everything the trainee can change.
-3. The trainee sets up notifications. The trainer retains authority over commitments, progression criteria, and level changes.
+**Main path**
 
-**Outcome** — The trainee can join before planning is complete. Once the trainer has approved the first level, the trainee can see what to do and what evidence to provide.
-
-**Related stories** — [T13, T14, T24](user_stories.md#trainee) and [R9, R18](user_stories.md#trainer).
-
-## UC-3 — Follow a Training Week
-
-**Objective** — Keep the trainee informed without repeatedly prompting them about work they cannot yet complete.
-
-### A Week Without Workouts
-
-1. The trainee books an assessment three weeks away. The proposed weekly overview lists the outstanding activities at the start of each week.
-2. All days are rest days. The trainee receives no daily workout reminders or missed-workout alerts while waiting.
-3. After the appointment, the trainee reports what they completed. The trainer reviews the activities, finishes defining Routine, and authorizes progression once the criteria are met.
-
-### A Week With Workouts
-
-1. The trainer sets a Routine criterion of training on three distinct days per week for three consecutive weeks. The trainee must maintain three active days per week afterward.
-2. The trainer asks for easy sessions of 15 minutes or less. The platform schedules a Monday walk, Wednesday band exercises, and a Friday walk.
-3. The proposed weekly overview shows all three sessions. On Monday, the daily notification gives the trainee the walk and a short preview of the next two days.
-4. The trainee completes the walk and submits evidence once. The other sessions follow the same pattern.
-
-**Outcome** — Three active days earn one qualifying week. The trainer still decides when to advance the trainee.
+1. The trainer invites the trainee, who accepts and joins the existing coaching relationship.
+2. The trainee confirms information already supplied and adds any missing details they can provide, such as availability, equipment, and limitations.
+3. The trainer reviews the shared information and resolves any discrepancies with the trainee. The trainer can edit all trainee-provided fields and retains authority over commitments and progression criteria.
+4. The trainee sets up access and notifications.
 
 **Other paths**
 
-- A missed commitment can trigger performance feedback. An optional same-day reminder about outstanding work belongs to M2.
-- If the trainer extends the requirement to four weeks after two qualifying weeks, those two weeks still count. Shortening it to two makes the trainee eligible for review. Removing the criterion ends the obligation while preserving the records.
+| Condition | Response |
+| --- | --- |
+| The trainer already has the information. | The trainer records it on the trainee’s behalf. The trainee can review it without entering it again. |
+| The pair work through setup together. | Either person can enter shared information during the same conversation. |
+| The first level is still being planned. | The trainee can finish onboarding without taking on training obligations. |
 
-**Related stories** — [T3, T7, T8, T15, T26, T27](user_stories.md#trainee) and [R3, R4, R5, R10](user_stories.md#trainer).
+**Outcome** — The trainee has access through their trainer. Once training begins, the trainee can see what is expected and how to report progress.
+
+**Related stories** — [T13, T14, T16, T24](user_stories.md#trainee) and [R9, R12](user_stories.md#trainer).
+
+## UC-3 — Follow a Training Week
+
+**Starting conditions** — The trainee has joined an active program. The current level and any continuing maintenance criteria determine what the week requires.
+
+**Main path**
+
+1. The platform shows the trainee upcoming commitments, outstanding activities, and expected time requirements.
+2. The platform generates any scheduled workouts using the trainer’s guidance and current restrictions. It combines applicable maintenance work into the same sessions.
+3. The trainee follows each applicable path below. Workouts and activities can occur independently or in the same week.
+4. The trainer reviews reported results, evidence, and gaps. The trainee can correct a report or supplement evidence without logging the same work twice.
+
+**Paths by circumstance**
+
+| Condition | Response |
+| --- | --- |
+| A workout is scheduled. | The trainee receives the day’s plan, performs the workout, and submits one report with supporting evidence. |
+| A trainer-assigned activity is outstanding. | The trainee sees it until they can complete it, then submits an explanation or evidence for trainer review. A pending activity alone does not trigger daily workout reminders. |
+| No workout is scheduled. | The trainee receives no workout notification and accrues no missed workout. If no activity is due either, no report is required. |
+| A commitment is missed or performance falls below an agreed target. | The platform respects notification limits when explaining the gap and how to recover. The trainer decides whether the program needs to change. |
+| A submission fails. | The platform explains how to recover so the trainee can distinguish a delivery failure from a missed commitment. |
+
+**Notification options** — A proposed weekly digest would summarize outstanding activities and scheduled work. A training-day notification could preview upcoming sessions. The optional same-day reminder for unfinished work belongs to M2.
+
+**Outcome** — Both people can see what was completed, what remains open, and what needs a decision. The trainer decides whether the trainee stays at the current level, advances, or revisits an earlier one.
+
+**Related stories** — [T3, T7, T8, T15, T18, T21, T26, T27](user_stories.md#trainee) and [R3, R4, R5, R10, R12, R14](user_stories.md#trainer).
