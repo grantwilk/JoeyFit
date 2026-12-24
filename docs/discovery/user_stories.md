@@ -23,7 +23,7 @@ The trainee works with a trainer to build a fitness routine they can sustain. Th
 | STORY-TRAINEE-15 | Get personalized workouts that fit my time and combine current training with earlier maintenance | Follow one plan and report each workout once. | [M1] |
 | STORY-TRAINEE-16 | Report pain, fatigue, or an injury and update the same training limits as my trainer | Keep upcoming workouts consistent with my current limitations. | [M1] |
 | STORY-TRAINEE-17 | Get notified when my trainer pauses or resumes training | Know when my commitments stop and when they start again. | [M1] |
-| STORY-TRAINEE-18 | See my trainer’s decision and explanation, correct a submitted report, or clarify its evidence | Resolve questions without logging the activity twice. | [M1] |
+| STORY-TRAINEE-18 | Correct a submitted report or update its evidence | Fix a mistake without logging the same effort twice. | [M2] |
 | STORY-TRAINEE-19 | Review and manage access to my personal information | Understand who can use it and change those permissions. | [M3] |
 | STORY-TRAINEE-20 | Export or delete my personal information | Keep a copy of my history or remove it when I leave. | [M3] |
 | STORY-TRAINEE-21 | Know when a plan or report failed to process and how to recover | Avoid losing work or mistaking a failed submission for a missed workout. | [M1] |
@@ -40,7 +40,7 @@ The trainee works with a trainer to build a fitness routine they can sustain. Th
 | STORY-TRAINEE-32 | Get a weekly phone notification with my upcoming plan, outstanding activities, and a recap | Prepare for the week without checking for updates. | [M1] |
 | STORY-TRAINEE-33 | See what I achieved when I advance and learn what the new level involves | Celebrate my progress and understand the next challenge. | [M1] |
 | STORY-TRAINEE-34 | Receive a revised schedule for the rest of the week when I change levels or resume training | Know which plan to follow right away. | [M1] |
-| STORY-TRAINEE-35 | Report meeting a criterion and see whether it still needs approval | Know what remains without requesting a promotion. | [M1] |
+| STORY-TRAINEE-35 | Report meeting a criterion and see its review status, including my trainer’s decision and explanation | Know what remains without requesting a promotion. | [M1] |
 
 ## Trainer
 
@@ -69,7 +69,7 @@ The trainer helps someone they already coach build consistency and become more i
 | STORY-TRAINER-19 | Configure training plans and review progress in a desktop browser without installing anything | Work on a larger screen and pick up where I left off on my phone. | [M1] |
 | STORY-TRAINER-20 | Decide which assigned activities can replace a scheduled workout | Count qualifying efforts toward the training schedule while keeping other tasks separate. | [M1] |
 | STORY-TRAINER-21 | Compare results against each maintenance criterion on a dashboard | Judge whether an earlier foundation needs attention. | [M1] |
-| STORY-TRAINER-22 | Schedule an agreed pause and return date in advance | Have training stop and restart on time without manual intervention. | [M2] |
+| STORY-TRAINER-22 | Schedule a pause in advance and optionally set an end date | Have training resume automatically only when we agree on a return date. | [M2] |
 | STORY-TRAINER-23 | Get an alert when a maintenance criterion goes unmet | Decide whether to intervene between reviews. | [M2] |
 | STORY-TRAINER-24 | Review any reported criterion as soon as it arrives or during my weekly review | Approve progress on my schedule using the same process for levels and the program target. | [M1] |
 | STORY-TRAINER-25 | Close the program once I confirm the target criteria are met | End all training obligations and automated follow-up immediately. | [M1] |
@@ -82,6 +82,7 @@ The trainer helps someone they already coach build consistency and become more i
 | STORY-TRAINER-32 | See when a trainee qualifies to advance and promote them once the next level is ready | Keep the current plan in effect until I authorize the change. | [M1] |
 | STORY-TRAINER-33 | See when maintenance work cannot fit across the week within the trainee’s available time | Resolve conflicts before they disrupt training. | [M1] |
 | STORY-TRAINER-34 | Return a trainee directly to a previously reached level when earlier foundations still hold | Avoid repeating levels after a setback. | [M1] |
+| STORY-TRAINER-35 | Coach multiple trainees with separate plans and progress records | Review and adjust each person’s training independently. | [M2] |
 
 ## Supporter
 
@@ -100,7 +101,7 @@ The developer keeps the platform reliable and affordable for everyone who uses i
 | ID | As a developer, I want to… | So I can… | Milestone |
 | --- | --- | --- | --- |
 | STORY-DEVELOPER-1 | Detect and resolve service failures | Keep training and coaching dependable. | [M1] |
-| STORY-DEVELOPER-2 | Support multiple coaching relationships with independent goals, schedules, and measures of progress | Let additional trainers adapt their programs without needing a software change. | [M2] |
+| STORY-DEVELOPER-2 | Support independent trainers who each coach one or more trainees | Expand beyond a single coaching pair while keeping each trainee’s program separate. | [M2] |
 | STORY-DEVELOPER-3 | See the total monthly cost of running the pilot | Keep recurring costs around $10 a month or less. | [M1] |
 | STORY-DEVELOPER-4 | Use tools and infrastructure that AI coding agents can inspect, change, and test | Delegate most development and routine maintenance while retaining oversight. | [M1] |
 | STORY-DEVELOPER-5 | Delegate routine operations to automation and get alerts for exceptions that need my judgment | Step in only when the service needs human help. | [M1] |

@@ -36,5 +36,5 @@
 | Weekly Review | A scheduled opportunity to review results, pending decisions, and the upcoming plan. The summary arrives automatically. The trainer can act at any time without signing off on the week. |
 | Progression | The trainer’s decision to advance the trainee to a higher level. The trainer judges whether the trainee meets the current level’s completion criteria and maintains earlier foundations. |
 | Regression | The trainer’s decision to move the trainee back to an earlier level to rebuild a foundation. Past results remain on record, and the trainer determines what the trainee must demonstrate again. |
-| Pause | A break agreed on by both people. Only the trainer can pause or resume training. Obligations and reminders stop during the break, and progress is preserved. |
+| Pause | An agreed break that suspends obligations and reminders while preserving progress. Training resumes automatically on the end date set by the trainer. Without an end date, the pause continues until the trainer resumes training. |
 | Program Completion | The trainer must confirm the target criteria are met before ending the program, even after the last defined level. Training stops immediately and the trainee keeps full access to the program history. |

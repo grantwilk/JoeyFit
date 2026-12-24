@@ -55,6 +55,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 | Condition | Response |
 | --- | --- |
+| The trainer already coaches another trainee on the platform. | In M2, the trainer can invite another trainee with a separate program. Each trainee works with one trainer. |
 | The trainer already has the information. | The trainer records it on the trainee’s behalf. The trainee can review it without entering it again. |
 | The pair work through setup together. | Either person can enter shared information during the same conversation. |
 | The first level is still being planned. | The trainee can finish onboarding without taking on training obligations. |
@@ -68,7 +69,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 ### Related Stories
 
 - [Trainee](user_stories.md#trainee): STORY-TRAINEE-13, STORY-TRAINEE-14, STORY-TRAINEE-16, STORY-TRAINEE-24
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-9, STORY-TRAINER-12
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-9, STORY-TRAINER-12, STORY-TRAINER-35
 
 ## USECASE-3: Follow a Training Week
 
@@ -83,7 +84,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 1. The weekly summary in USECASE-4 shows scheduled workouts, outstanding activities, and time estimates. The trainee can see detailed plans for the next three days.
 2. The platform generates any scheduled workouts using the trainer’s guidance and current restrictions. It combines applicable maintenance work into the same sessions.
 3. The trainee follows each applicable path below. Workouts and activities can occur independently or in the same week.
-4. The trainer reviews reported results, evidence, and gaps. The trainee can correct a report or supplement evidence without logging the same work twice.
+4. The trainer reviews reported results, evidence, and gaps. The trainee can see the trainer’s decision and explanation.
 
 ### Other Paths
 
@@ -95,6 +96,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 | The trainee reports meeting a criterion. | The trainer can receive an immediate alert or review the report in the weekly summary. The same process applies to level and program criteria. |
 | No workout is scheduled. | The trainee receives no workout notification and accrues no missed workout. If no activity is due either, no report is required. |
 | A commitment is missed or performance falls below an agreed target. | The platform respects notification limits when explaining the gap and how to recover. The trainer decides whether the program needs to change. |
+| The trainee spots a mistake after submission. | In M2, the trainee can correct the original report or update its evidence. |
 | A submission fails. | The platform explains how to recover so the trainee can distinguish a delivery failure from a missed commitment. |
 
 ### Outcome
@@ -130,7 +132,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 | --- | --- |
 | The trainer takes no action. | Training continues without a formal sign-off. Pending decisions appear in each weekly summary until resolved. |
 | A decision arises between check-ins. | The trainer can review evidence, approve activities, or change levels at any time. |
-| Evidence is unclear. | The trainer explains what is missing. The trainee can amend the original report. |
+| Evidence is unclear. | The trainer explains what is missing. In M2, the trainee can amend the original report. |
 | A level change may be appropriate. | The trainer considers advancement under USECASE-5 or regression under USECASE-9. |
 
 ### Outcome
@@ -247,7 +249,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Related Stories
 
-- [Trainee](user_stories.md#trainee): STORY-TRAINEE-9, STORY-TRAINEE-10, STORY-TRAINEE-18, STORY-TRAINEE-21, STORY-TRAINEE-26, STORY-TRAINEE-29
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-9, STORY-TRAINEE-10, STORY-TRAINEE-21, STORY-TRAINEE-26, STORY-TRAINEE-29
 - [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-6, STORY-TRAINER-7, STORY-TRAINER-8, STORY-TRAINER-14
 
 ## USECASE-8: Pause and Resume Training
@@ -260,7 +262,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 1. The trainer pauses the active program.
 2. The platform notifies the trainee and suspends all obligations and reminders.
-3. The trainer resumes training when the pair agree to return.
+3. Without an end date, the pause continues until the trainer resumes training.
 4. The platform replans from the point of interruption using current training limits.
 5. The platform notifies the trainee that training has resumed and sends the revised schedule for the rest of the week.
 
@@ -268,7 +270,8 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 | Condition | Response |
 | --- | --- |
-| The pair know the dates in advance. | In M2, the trainer can schedule the pause and resumption. The trainee receives a notification as each takes effect. |
+| The break starts later. | In M2, the trainer can schedule the pause to start on the agreed date. |
+| The pair agree on a return date. | In M2, the trainer can set an end date on the pause. Training resumes automatically on that date. |
 | Activities or approvals are pending. | They remain open. The trainee may submit work and the trainer may review it voluntarily during the pause. |
 | The break interrupts a qualifying period. | Time already earned still counts. The break neither advances nor resets the qualifying period. |
 | The trainee’s circumstances have changed. | The pair update shared limitations. The trainer reassesses the plan before incompatible work resumes. |
