@@ -16,6 +16,9 @@
 | --- | --- |
 | Training Guidance | The trainer’s instructions for generating workouts at a given level. Guidance can range from a broad objective to specific exercises and restrictions. |
 | Workout | A scheduled session of one or more exercises. The platform generates workouts from the trainer’s guidance on levels that call for them. One workout can advance the current level and maintain earlier ones. |
+| Training Limit | A restriction on planned exercise that either person can update. A temporary limit applies only for the specified period. |
+| Workout Completion | The trainee reports completing a workout with the required evidence. It counts immediately without trainer approval. |
+| Missed Workout | A scheduled workout without the required submission by day’s end, excluding work prevented by a confirmed platform failure. |
 | Exercise | An individual movement or physical task within a workout, such as a squat or a walk. Its prescription can specify sets, repetitions, weight, time, or distance. |
 | Activity | A task the trainer assigns to satisfy a completion criterion. It can involve exercise or another kind of work and has no fixed training day. A trainer might count running a practice race toward the workout schedule while treating race registration as a separate task. |
 
@@ -23,7 +26,7 @@
 
 | Term | Definition |
 | --- | --- |
-| Criterion | A condition the trainer evaluates using an activity, a measurement, or their own assessment. |
+| Criterion | A verifiable condition. Automatic evaluation applies a defined rule to recorded measurements. Trainer evaluation uses human judgment against an observable standard. |
 | Completion Criterion | A condition the trainee must meet to finish a level or the program, such as being active five days a week for three consecutive weeks. |
 | Maintenance Criterion | A condition that continues to apply after a level is complete. It stays in effect through the rest of the program and can differ from the original completion criterion. Some levels need none. |
 | Measurement | An observed value used to evaluate a criterion, such as the number of active days in a week. |
