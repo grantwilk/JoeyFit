@@ -1,17 +1,5 @@
 # User Stories
 
-Each row links to its [project milestone](milestones.md).
-
-The trainer invites a trainee they already coach. They can discuss goals, limitations, and progress outside the platform and record only what the plan needs. There is no independent trainee signup or trainer search.
-
-**Pilot Experience**
-
-The pilot should feel polished from the first invitation through the first progress review. Use consistent typography, spacing, and visual cues so the next action and its outcome are easy to recognize.
-
-- **Trainee** — Make it easy to see what to do, report it once, and know whether it was received.
-- **Trainer** — Make changes, missing evidence, and decisions easy to spot without reading every activity in detail.
-- **Both** — Favor fewer steps, shorter explanations, and less repeated work when weighing an extra feature. Keep the pilot’s training information within the pair.
-
 ## Trainee
 
 The trainee is working toward a fitness goal with a trainer who invites them to the platform. They need guidance and accountability that fit around their personal life and other commitments.
@@ -24,14 +12,14 @@ The trainee is working toward a fitness goal with a trainer who invites them to 
 | T4 | Share changes in my availability, energy, or circumstances | Work with my trainer to keep the plan realistic. | [M1] |
 | T5 | See how my progress compares with my goal and why my plan has changed | Understand what to keep doing and where to focus next. | [M1] |
 | T6 | Know what to do next, how to do it, and why it matters | Train independently between conversations with my trainer. | [M1] |
-| T7 | Report what I did and share supporting evidence when appropriate | Give my trainer a clear picture of my effort with minimal recordkeeping. | [M1] |
+| T7 | Submit my activity and any required evidence together and see confirmation | Know the report is available to my trainer without logging it again. | [M1] |
 | T8 | Get a notification with my plan for the day and a follow-up reminder if an activity or its evidence is still outstanding | Follow through without having to remember to check the plan. | [M1] |
 | T9 | See what I missed and how to resume | Get back on track after an interruption. | [M1] |
 | T10 | Reschedule an activity when my plans change and see how it affects upcoming training | Adjust to a disruption before I miss a commitment. | [M2] |
 | T11 | Invite supporters, choose what they can see, and stop sharing at any time | Get encouragement while keeping personal details and coaching conversations private. | [M2] |
 | T12 | See who cheered me on and which effort they recognized | Feel supported even when my next milestone is a long way off. | [M2] |
 | T13 | Record or confirm the goals, experience, limitations, and availability I discussed with my trainer | Get a plan that reflects my circumstances without repeating the conversation. | [M1] |
-| T14 | Join through an invitation from my existing trainer | Start with the right trainer and program. | [M1] |
+| T14 | Join only through my existing trainer’s invitation | Start my program without a separate signup or trainer search. | [M1] |
 | T15 | Receive activities tailored to my goals, progress, and trainer’s guidance | Follow a personalized plan without designing it myself. | [M1] |
 | T16 | Report pain, fatigue, or an injury and update the same training limits as my trainer | Keep upcoming activities consistent with my current limitations. | [M1] |
 | T17 | Pause or resume training and see when my trainer does the same | Keep my history without accumulating missed activities during an agreed break. | [M1] |
@@ -39,6 +27,8 @@ The trainee is working toward a fitness goal with a trainer who invites them to 
 | T19 | Review and manage access to my personal information | Understand who can use it and change those permissions. | [M3] |
 | T20 | Export or delete my personal information | Keep a copy of my history or remove it when I leave. | [M3] |
 | T21 | Know when a plan or report failed to process and how to recover | Avoid losing work or mistaking a failed submission for a missed activity. | [M1] |
+| T22 | See consistent typography, spacing, and clear status cues from invitation through progress review | Recognize the next action and its result at a glance. | [M1] |
+| T23 | Keep my training records between my trainer and me by default | Share feedback and evidence without exposing them to others. | [M1] |
 
 ## Trainer
 
@@ -54,13 +44,15 @@ The trainer brings an existing coaching relationship to the platform and guides 
 | R6 | Offer encouragement, give feedback, and revise the plan with the trainee | Help them stay motivated and work through setbacks. | [M1] |
 | R7 | See which activities the trainee rescheduled and what changed in the plan | Distinguish a change of plans from a missed activity and adjust upcoming work if needed. | [M2] |
 | R8 | Choose which events, such as missed activities or milestones reached, trigger immediate notifications and which appear in a daily or weekly summary | Know when to follow up or offer encouragement without checking for updates. | [M1] |
-| R9 | Invite a trainee I already coach and record the starting point we agreed on | Begin with the context from our conversation. | [M1] |
+| R9 | Invite someone I already coach and record the starting point we agreed on outside the app | Capture only what the plan needs without repeating our discussion. | [M1] |
 | R10 | Set instructions and boundaries for automatically planned activities | Delegate routine planning while retaining control of the program. | [M1] |
 | R11 | Inspect and override an automatically planned activity when needed | Correct an unsuitable recommendation without approving every activity by hand. | [M1] |
 | R12 | Update the same training limits as the trainee and see their changes | Keep generated activities, scheduled work, and manual changes within current limits. | [M1] |
 | R13 | Recognize a prolonged absence and reassess the starting point with the trainee | Help them return with a realistic plan. | [M2] |
 | R14 | Accept, question, or reject evidence and explain why | Resolve discrepancies and make the next step clear. | [M1] |
 | R15 | Pause or resume the trainee’s program and see when they do the same | Keep scheduled activities and reminders aligned with the break. | [M1] |
+| R16 | See changes, missing evidence, and pending decisions together | Focus my review on what needs attention without opening every activity. | [M1] |
+| R17 | Use consistent, clearly labeled controls to review and update plans without reentering information | Finish routine coaching tasks in a few steps with minimal reading. | [M1] |
 
 ## Supporter
 
