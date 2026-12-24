@@ -28,7 +28,10 @@ The trainer is preparing a program for someone they coach. The trainee can contr
 
 The program has a verifiable target and an approved starting level. Completing the last level defined so far does not automatically complete the program. The trainer evaluates the target criteria separately.
 
-**Related Stories** — [T1, T13](user_stories.md#trainee) and [R1, R2, R5, R9, R10](user_stories.md#trainer).
+**Related Stories**
+
+- [Trainee](user_stories.md#trainee) — STORY-TRAINEE-1, STORY-TRAINEE-13
+- [Trainer](user_stories.md#trainer) — STORY-TRAINER-1, STORY-TRAINER-2, STORY-TRAINER-5, STORY-TRAINER-9, STORY-TRAINER-10
 
 ## USECASE-2: Onboard a Trainee
 
@@ -55,7 +58,10 @@ A trainer and trainee already work together. The trainer can invite the trainee 
 
 The trainee has access through their trainer. Once training begins, the trainee can see what is expected and how to report progress.
 
-**Related Stories** — [T13, T14, T16, T24](user_stories.md#trainee) and [R9, R12](user_stories.md#trainer).
+**Related Stories**
+
+- [Trainee](user_stories.md#trainee) — STORY-TRAINEE-13, STORY-TRAINEE-14, STORY-TRAINEE-16, STORY-TRAINEE-24
+- [Trainer](user_stories.md#trainer) — STORY-TRAINER-9, STORY-TRAINER-12
 
 ## USECASE-3: Follow a Training Week
 
@@ -88,4 +94,7 @@ A proposed weekly digest would summarize outstanding activities and scheduled wo
 
 Both people can see what was completed, what remains open, and what needs a decision. The trainer decides whether the trainee stays at the current level, advances, or revisits an earlier one.
 
-**Related Stories** — [T3, T7, T8, T15, T18, T21, T26, T27](user_stories.md#trainee) and [R3, R4, R5, R10, R12, R14](user_stories.md#trainer).
+**Related Stories**
+
+- [Trainee](user_stories.md#trainee) — STORY-TRAINEE-3, STORY-TRAINEE-7, STORY-TRAINEE-8, STORY-TRAINEE-15, STORY-TRAINEE-18, STORY-TRAINEE-21, STORY-TRAINEE-26, STORY-TRAINEE-27
+- [Trainer](user_stories.md#trainer) — STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-5, STORY-TRAINER-10, STORY-TRAINER-12, STORY-TRAINER-14
