@@ -1,5 +1,0 @@
-{
-  "targets": ["codexcli"],
-  "features": ["rules"],
-  "delete": false
-}

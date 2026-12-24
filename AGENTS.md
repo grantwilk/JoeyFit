@@ -6,7 +6,6 @@
 
 ## Workflow
 
-- Edit `.rulesync/rules/project.md`, run `npx rulesync@53.1.0 generate`, and commit both the source and `AGENTS.md`.
 - Always use the repository’s [issue template](.github/ISSUE_TEMPLATE/task.md) and [PR template](.github/pull_request_template.md) when creating issues and pull requests.
 - Link each PR to an issue assigned to the maintainer. Use the repository’s available status labels to reflect progress and clear stale labels on closure.
 - Start new work from the latest default branch. Commit and push only to the task branch, named `codex/<issue-number>-<short-description>`.
