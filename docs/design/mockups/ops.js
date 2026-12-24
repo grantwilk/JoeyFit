@@ -4,7 +4,7 @@ function ops(page, state) {
   const button = (action, label, primary = false) =>
     `<button type="button" data-op="${action}" class="${primary ? "primary" : ""}">${label}</button>`;
   const card = (title, content) =>
-    `<section class="card"><h3>${title}</h3>${content}</section>`;
+    `<section class="card"><h2>${title}</h2>${content}</section>`;
   const frame = (content) =>
     `<p class="muted">Developer simulation · Fictional records and services</p><div aria-live="polite">${content}</div>`;
   const incident = d.fixed

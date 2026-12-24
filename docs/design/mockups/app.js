@@ -80,7 +80,7 @@ const artwork =
   ).join("") +
   "</svg>";
 const hero = (label, title, sub, action) =>
-  `<section class="hero">${artwork}<div class="eyebrow">${label}</div><h2>${title}</h2><p>${sub}</p>${action}</section>`;
+  `<section class="hero">${themes[theme]?.art || artwork}<div class="eyebrow">${label}</div><h2>${title}</h2><p>${sub}</p>${action}</section>`;
 const modal = $("modal");
 function show(title, content) {
   modal.setAttribute("aria-label", title);
@@ -163,6 +163,7 @@ function render(msg = "") {
         "",
       )}</div><p>Fictional data · Local simulation · Refresh to reset</p><div id="styles"></div></div>`;
     if (window.styleHome) styleHome();
+    scrollTo(0, 0);
     return;
   }
   const nav = Object.entries(routes[role]);
@@ -176,7 +177,7 @@ function render(msg = "") {
     ) +
     btn("map", "Scenarios") +
     btn("reset", "Reset");
-  if (window.styleTools) styleTools();
+  styleTools();
   const body = library
     ? components()
     : `<div class="stack">${role === "Developer" ? ops(page, state) : content()}</div>`;
@@ -307,7 +308,9 @@ function content() {
                       ? btn("report", "Log workout")
                       : "<p>Preview only</p>"),
                 )) +
-        go("progress", "View progress")
+        (layout === "desk"
+          ? card("Weekly rhythm", rhythm() + go("progress", "View progress →"))
+          : go("progress", "View progress"))
       );
     case "week":
       if (layout === "inbox" && !s.paused)
@@ -607,7 +610,7 @@ function map() {
       scenarios
         .map(([id, label], j) => line("USECASE-" + (j + 1), go(id, label)))
         .join("") +
-      "<h3>Story shortcuts</h3>" +
+      '<h3>Story shortcuts</h3><label>Search by ID or keyword<input id="storySearch" type="search" placeholder="Try evidence"></label><small role="status" id="resultCount">69 stories</small>' +
       stories
         .map(
           ([id, label, to]) =>
@@ -654,7 +657,7 @@ function action(key) {
       return navigate(k === "inbox" ? "week" : "today");
     case "go":
       if (!layout) layout = "focus";
-      if (k === "today" && page !== "week") s.day = 2;
+      if (k === "today" && (page !== "week" || modal.open)) s.day = 2;
       return navigate(k);
     case "reset":
       state = clean();

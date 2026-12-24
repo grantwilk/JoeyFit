@@ -1,4 +1,8 @@
 :root {
+  --hero: var(--paper);
+  --heroink: var(--ink);
+  --cta: var(--accent);
+  --ctatext: var(--onaccent);
   --paper: #fff;
   --ink: #17191b;
   --muted: #535961;
@@ -321,4 +325,184 @@ dialog::backdrop {
   .fb-shell:not(.fb-inbox) .stack > .muted {
     grid-column: 1/-1;
   }
+}
+#tools:empty {
+  display: none;
+}
+#tools select {
+  color-scheme: dark;
+}
+#tools button:hover {
+  background: #454954;
+}
+#styles {
+  padding-top: 36px;
+}
+.tiles {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+}
+.home .tile {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  align-content: start;
+}
+.tile strong {
+  font-size: 19px;
+}
+.sample {
+  display: grid;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  height: 125px;
+  border-radius: 6px;
+}
+.sample b {
+  font-size: 54px;
+  padding-left: 20px;
+}
+.sample .art {
+  position: absolute;
+  right: 0;
+  width: 55%;
+  height: 100%;
+}
+.sw {
+  display: block;
+  border-radius: 50%;
+  border: 1px solid #7775;
+  width: 22px;
+  height: 22px;
+}
+.chips {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(94px, 1fr));
+  gap: 10px;
+}
+.chips i {
+  display: block;
+  height: 64px;
+  border: 1px solid var(--line);
+  border-radius: var(--button);
+}
+.chips small {
+  display: block;
+}
+.bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  margin: 16px 0;
+}
+.bars div {
+  font: 600 12px var(--font);
+  text-align: center;
+  flex: 1;
+}
+.bars i {
+  display: block;
+  width: 75%;
+  margin: 0 auto 8px;
+  border-radius: var(--button);
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.check input {
+  width: 22px;
+  accent-color: var(--accent);
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.home [data-act="looks"] {
+  margin-left: 6px;
+}
+.home > button {
+  padding: 12px;
+}
+body[data-theme=""] .hero .eyebrow,
+body[data-theme=""] .hero p {
+  max-width: 68%;
+}
+#app .hero .badge {
+  background: var(--paper);
+  color: var(--ink);
+}
+@media (max-width: 640px) {
+  #tools:not(:empty) {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 5px;
+  }
+  #tools > * {
+    flex: 0 0 auto;
+    width: auto;
+    max-width: 128px;
+  }
+  #tools #Style {
+    order: -1;
+  }
+  #tools [data-act="library"] {
+    order: -1;
+  }
+  #tools [data-act="home"] {
+    order: -2;
+  }
+  #tools [data-act="library"] {
+    font-size: 12px;
+  }
+  .fb-shell.fb-desk {
+    padding: 0;
+  }
+  .hero h2 {
+    font-size: clamp(25px, 7.8vw, 34px);
+    max-width: 72%;
+  }
+}
+@media (max-width: 640px) {
+  #tools:not(:empty) {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+  }
+  #tools > * {
+    grid-column: span 3;
+    max-width: 100%;
+    padding: 4px;
+    width: 100%;
+    font-size: 12px;
+  }
+  #tools > select {
+    padding-inline: 1px;
+  }
+  #tools [data-act="home"] {
+    grid-column: span 3;
+  }
+  #tools #Style {
+    grid-column: span 5;
+  }
+  #tools [data-act="library"] {
+    grid-column: span 4;
+  }
+}
+.stack > button {
+  align-self: start;
+  justify-self: start;
+}
+#app .stack > button[data-act="library"] {
+  grid-column: 1/-1;
+}
+#app .hero :focus-visible {
+  outline-color: var(--heroink, var(--ink));
+}
+.hero button:not(.primary) {
+  background: var(--paper);
+  color: var(--ink);
 }
