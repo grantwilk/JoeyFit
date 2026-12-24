@@ -1,6 +1,6 @@
 # Automation
 
-The [worker](architecture.md#components) assembles plans. The backend applies [training rules](training_logic.md) and holds the only authority to publish generated work.
+The [Workout and Notification Coordinator](architecture.md#components) assembles plans. The backend applies [training rules](training_logic.md) and holds the only authority to publish generated work.
 
 ## Generation Contracts
 
@@ -9,7 +9,7 @@ The [worker](architecture.md#components) assembles plans. The backend applies [t
 | Program proposal | Starting abilities, constraints, available time, motivation, and target | Ordered level suggestions with criteria and activities. The trainer can edit, discard, or plan manually. |
 | Workout | Approved guidance, selected slot, permitted movements, equipment, remaining maintenance, and recent workload | Ordered exercises with instructions, purpose, quantities, and estimated duration. Valid sessions publish automatically unless the trainer has overridden the slot. |
 
-Use only relevant constraints. Exclude identity, contact details, private evidence, and raw report notes. Treat free text as guidance within the contract. The generator cannot change restrictions, criteria, dates, or permissions.
+Use only relevant constraints. Exclude identity, contact details, private evidence, and raw report notes. Treat free text as guidance within the contract. The Program and Workout Generator cannot change restrictions, criteria, dates, or permissions.
 
 ## Validate and Publish
 
