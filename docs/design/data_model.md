@@ -21,7 +21,7 @@ erDiagram
     CRITERION ||--o{ CONTRIBUTION : counts
 ```
 
-A trainer can plan before the invited trainee joins. The relationship holds the trainer account and an optional trainee account until acceptance. Enforce one pair in M1. In M2, each additional trainee has a separate relationship. A trainee has one trainer at a time.
+A trainer can plan before the invited trainee joins. The relationship holds the trainer account and an optional trainee account until acceptance. Each trainer and trainee pair has a separate relationship that scopes access to its programs. A trainee has one trainer at a time.
 
 ## Records and Invariants
 

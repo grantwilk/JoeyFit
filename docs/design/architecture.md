@@ -1,8 +1,8 @@
 # System Architecture
 
-The pilot serves one trainer and one trainee through a shared web application. The proposed design keeps training decisions in one backend so a phone, a desktop browser, and a scheduled task all apply the same rules.
+Trainers and trainees use a shared web application. One backend applies the same training rules to requests from phones, desktop browsers, and scheduled tasks.
 
-Start with the [program use cases](../discovery/use_cases.md). The [technology stack](technology_stack.md) maps the components below to proposed services. The [data model](data_model.md) describes their records and [authentication](authentication.md) defines who can use them.
+Start with the [program use cases](../discovery/use_cases.md). The [technology stack](technology_stack.md) maps the components below to the services that run them. The [data model](data_model.md) describes their records and [authentication](authentication.md) defines who can use them.
 
 ## Components
 
@@ -63,4 +63,4 @@ A pause suppresses obligations and reminders while preserving pending reviews. A
 
 ## Design Boundaries
 
-The [discovery decisions](../discovery/goals.md) govern the division of responsibility. Training logic will define measurable rules and qualifying periods. Automation, evidence, and notification design will specify generator inputs, acceptable proof, and delivery limits. These components must support those policies without moving coaching authority into the generator.
+The [discovery decisions](../discovery/goals.md) govern the division of responsibility. The backend applies measurable rules, tracks qualifying periods, and enforces evidence requirements and notification limits. The generator suggests training plans within those constraints. The trainer retains authority over coaching decisions.

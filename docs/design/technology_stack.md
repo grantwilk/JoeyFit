@@ -1,8 +1,8 @@
 # Technology Stack
 
-The proposed pilot uses one web application, one Python codebase, and managed services in one AWS account. The selection favors a small operating burden and a familiar API language. The [developer stories](../discovery/user_stories.md#developer) establish the cost and maintenance goals.
+The system uses one web application, one Python codebase, and managed services in one AWS account. The selection favors a small operating burden and a familiar API language. The [developer stories](../discovery/user_stories.md#developer) establish the cost and maintenance goals.
 
-## Proposed Choices
+## Components and Services
 
 | Responsibility | Choice | Reason and Trade-Off |
 | --- | --- | --- |
@@ -14,14 +14,14 @@ The proposed pilot uses one web application, one Python codebase, and managed se
 | Evidence | Separate private S3 storage | Keep binary files outside program records. File retention and recovery drive long-term cost. |
 | Identity | Cognito user pool with managed sign-in | Delegate credentials and recovery while the application owns [coaching permissions](authentication.md). |
 | Notifications | Web Push and a service worker | Reach installed phones without store distribution. Delivery depends on permissions and the device. |
-| Generation | A Python adapter to a managed model, with Amazon Bedrock as the first candidate | Keep provider-specific code out of training rules. Select a model only after comparing output quality, input handling, latency, and cost. |
+| Generation | A Python adapter to a managed model | Keep provider-specific code out of training rules. Select a model only after comparing output quality, input handling, latency, and cost. |
 | Deployment and diagnostics | AWS SAM, CloudFormation, and CloudWatch | Keep infrastructure reproducible and logs bounded. Exclude evidence, personal notes, and model prompts from logs. |
 
-## Pilot Decision Checks
+## Validation Criteria
 
-| Question | Evidence Needed Before Adoption |
+| Question | Verification Method |
 | --- | --- |
-| Can both phones receive the daily plan? | Test permission, delivery with the app closed, opening the right workout, and restoring notifications after permission loss. Start with Android. On iOS, test [Home Screen installation and a user-initiated permission request](https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/). |
+| Can Android and iOS devices receive the daily plan? | Test permission, delivery with the app closed, opening the right workout, and restoring notifications after permission loss. Start with Android. On iOS, test [Home Screen installation and a user-initiated permission request](https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/). |
 | Can the trainer switch devices? | Edit a plan on desktop and verify that a previously opened phone session sees the new revision before acting. |
 | Can the records support weekly review? | Demonstrate a week of planned and reported work, pending claims, and earlier maintenance from one program without scanning unrelated records. |
 | Can a model run within the worker’s limits? | Measure generation and retry time on representative fictional programs. Reject outputs that violate restrictions or arrive after the plan changes. |
@@ -29,8 +29,8 @@ The proposed pilot uses one web application, one Python codebase, and managed se
 
 ## Cost Envelope
 
-Treat **about $10 per month** as the target for the whole pilot. Validate it using [AWS pricing estimates](https://calculator.aws/) for the intended region without assuming promotional credits.
+Use **about $10 per month** as the cost target for a reference workload of one trainer and one trainee. Validate it using [AWS pricing estimates](https://calculator.aws/) for the intended region without assuming promotional credits.
 
-Model one pair over 30 days, then repeat with increased retries and accumulated photos. Count requests and execution time, stored data and backups, downloads, identity and email, scheduled work, logs, DNS, and model input and output. Include any recurring charges outside AWS.
+Model 30 days of usage, then repeat with increased retries and accumulated photos. Count requests and execution time, stored data and backups, downloads, identity and email, scheduled work, logs, DNS, and model input and output. Include any recurring charges outside AWS.
 
-Use deterministic rules for measurements and scheduling. Generate only changed plans, bound retries, and measure model usage separately. If the estimate exceeds the target, revisit generation frequency and fixed charges before adopting the stack. Keep required notifications and access to training history intact.
+Use deterministic rules for measurements and scheduling. Generate only changed plans, bound retries, and measure model usage separately. If the estimate exceeds the target, revisit generation frequency and fixed charges. Keep required notifications and access to training history intact.

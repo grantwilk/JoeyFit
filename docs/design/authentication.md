@@ -1,10 +1,10 @@
 # Authentication and Access
 
-The pilot serves an existing coaching pair. Sign-in establishes identity. The [coaching relationship](data_model.md) determines which records that identity may access.
+Sign-in establishes identity. The [coaching relationship](data_model.md) determines which records that identity may access.
 
 ## Join a Program
 
-1. The pilot operator provisions the initial trainer through managed identity administration. Public trainer registration is disabled.
+1. An administrator provisions trainer accounts through the identity provider. Public trainer registration is disabled.
 2. The trainer invites the trainee by email before or after planning. The application records the intended address and a single-use, expiring invitation for that relationship.
 3. The recipient signs in through the identity provider. The backend checks the verified email against the invitation and binds the provider’s stable account identifier to the relationship.
 4. Accept the invitation and bind the account in one operation. Joining alone creates no training obligations.
@@ -17,9 +17,9 @@ An expired, revoked, or already used invitation cannot grant access. A mismatche
 | --- | --- | --- |
 | Shared starting information and limits | View and update permitted personal fields. | Review and edit shared inputs for their trainee. |
 | Program and schedule | Read the assigned plan and upcoming work. | Set commitments, override workouts, and control program and level changes. |
-| Reports and evidence | Submit and view personal records. Corrections and late evidence belong to M2. | Inspect evidence for their trainee and remove invalid workout credit. |
+| Reports and evidence | Submit and view personal records. The [trainee stories](../discovery/user_stories.md#trainee) define when corrections and late submissions are allowed. | Inspect evidence for their trainee and remove invalid workout credit. |
 | Criteria | Report progress and view decisions. | Evaluate claims, return them to unmet, and grant exceptions. |
-| Completed program | Retain full access to personal history and evidence. | Proposed access is read-only while the coaching relationship remains active. |
+| Completed program | Retain full access to personal history and evidence. | View the program while the coaching relationship remains active. Access is read-only. |
 | Device subscriptions | Manage personal devices only. | Manage personal devices only. |
 
 The backend checks the authenticated account, relationship, requested action, and resource on every request. An identifier supplied by a browser grants no access on its own. Deny anything outside the permitted scope. Neither developer status nor a supporter invitation grants access to private training records.
