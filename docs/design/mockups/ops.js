@@ -15,13 +15,13 @@ function ops(page, state) {
       card(
         incident,
         `<p>Job 084 · 06:40 · Two retries exhausted. One report is protected from a missed workout.</p>
-      ${d.analysis ? "<p><strong>Agent diagnosis</strong></p><p>The worker stopped after the file upload. The receipt is missing. Retry the original job first. If the record is unavailable, restore it from the verified snapshot.</p>" : button("diagnose", "Send redacted report to agent", true)}`,
+      ${d.analysis ? "<p><strong>Agent diagnosis</strong></p><p>The Training API stopped after the file upload. The receipt is missing. Retry the original job first. If the record is unavailable, restore it from the verified snapshot.</p>" : button("diagnose", "Send redacted report to agent", true)}`,
       ) +
         (d.analysis
           ? card(
               "Recovery",
               d.fixed
-                ? `<p>Worker healthy. ${d.fixed} One receipt confirmed, one credit recorded, no duplicate or missed workout.</p>${button("repeat", "Replay incident")}`
+                ? `<p>Training API healthy. ${d.fixed} One receipt confirmed, one credit recorded, no duplicate or missed workout.</p>${button("repeat", "Replay incident")}`
                 : `<p>Both paths reuse the original submission ID. No evidence is shown here.</p><div class="row">${button("retry", "Retry job", true)}${button("restore", "Recover from snapshot")}</div>`,
             )
           : ""),
@@ -72,7 +72,7 @@ function ops(page, state) {
       ) +
       card(
         "Managed services",
-        `<p>One AWS account · Automatic backups and scheduled checks</p>${button("services", d.services ? "Hide services" : "Inspect services")}${d.services ? `<p>API · Healthy<br>Worker · ${d.fixed ? "Healthy" : "Action needed"}<br>Records · Snapshot verified<br>Web delivery · Healthy</p>` : ""}`,
+        `<p>One AWS account · Automatic backups and scheduled checks</p>${button("services", d.services ? "Hide services" : "Inspect services")}${d.services ? `<p>Training API · ${d.fixed ? "Healthy" : "Action needed"}<br>Workout and Notification Coordinator · Healthy<br>Training Database · Snapshot verified<br>Web delivery · Healthy</p>` : ""}`,
       ) +
       card(
         incident,
