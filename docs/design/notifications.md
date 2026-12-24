@@ -1,6 +1,6 @@
 # Notifications
 
-Notifications take each person directly to the relevant plan, report, or decision. The [scheduler](architecture.md#deliver-scheduled-work) uses the program’s time zone and checks eligibility again before delivery.
+Notifications take each person directly to the relevant plan, report, or decision. The [Workout and Notification Coordinator](architecture.md#deliver-scheduled-work) uses the program’s time zone and checks eligibility again before delivery.
 
 ## Delivery Rules
 
