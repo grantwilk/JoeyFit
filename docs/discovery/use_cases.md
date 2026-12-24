@@ -81,7 +81,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Main Path
 
-1. The platform shows the trainee upcoming commitments, outstanding activities, and expected time requirements.
+1. The trainee checks the weekly summary from USECASE-4 for scheduled workouts, outstanding activities, and the time each requires.
 2. The platform generates any scheduled workouts using the trainer’s guidance and current restrictions. It combines applicable maintenance work into the same sessions.
 3. The trainee follows each applicable path below. Workouts and activities can occur independently or in the same week.
 4. The trainer reviews reported results, evidence, and gaps. The trainee can correct a report or supplement evidence without logging the same work twice.
@@ -90,15 +90,12 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 | Condition | Response |
 | --- | --- |
-| A workout is scheduled. | The trainee receives the day’s plan, performs the workout, and submits one report with supporting evidence. |
+| A workout is scheduled. | The trainee receives the day’s plan in a notification that may also preview upcoming sessions. They complete the workout and submit one report with supporting evidence. |
+| A workout or its evidence is still outstanding later that day. | The trainee can receive one optional reminder. |
 | A trainer-assigned activity is outstanding. | The trainee sees it until they can complete it, then submits an explanation or evidence for trainer review. A pending activity alone does not trigger daily workout reminders. |
 | No workout is scheduled. | The trainee receives no workout notification and accrues no missed workout. If no activity is due either, no report is required. |
 | A commitment is missed or performance falls below an agreed target. | The platform respects notification limits when explaining the gap and how to recover. The trainer decides whether the program needs to change. |
 | A submission fails. | The platform explains how to recover so the trainee can distinguish a delivery failure from a missed commitment. |
-
-### Notification Options
-
-The weekly summary in USECASE-4 covers outstanding activities and scheduled work. A training-day notification could preview upcoming sessions. The optional same-day reminder for unfinished work belongs to M2.
 
 ### Outcome
 
