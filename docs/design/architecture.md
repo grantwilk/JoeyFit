@@ -21,7 +21,7 @@ flowchart LR
     Push --> Browser
 ```
 
-The API and worker run the same application code with different entry points and permissions. The API handles interactive requests. The worker handles scheduled work, generation, and delivery. Neither the browser nor the generator can directly change program records.
+The API handles interactive requests. The worker generates plans and delivers scheduled updates. Both use the same training rules with separate permissions. The backend evaluates measurements and enforces evidence requirements. The generator can suggest exercises but cannot write records or make [coaching decisions](../discovery/goals.md#non-goals).
 
 ## How Work Moves Through the System
 
@@ -35,32 +35,34 @@ The API and worker run the same application code with different entry points and
 ### Plan and Revise a Week
 
 1. The worker reads the current program revision, available time, applicable maintenance, and effective limits.
-2. The generator proposes exercises within those bounds. The backend checks the result before publishing it. If no compatible plan is available, flag the conflict for the trainer and withhold incompatible work.
-3. The trainer can replace a workout. A changed restriction, level, or schedule invalidates affected future work. Reject stale generation results even if they arrive after a replacement.
-4. The trainee sees one schedule, including a detailed three-day outlook. Replan only affected remaining work and preserve completed sessions.
+2. The generator proposes exercises within those bounds. The backend checks the result before publishing it. If no plan fits, the backend withholds incompatible work and flags the conflict for the trainer.
+3. The trainer can replace a workout. A changed restriction, level, or schedule invalidates affected future work. The backend rejects stale results using the [revision checks](data_model.md#consistency-rules).
+4. The trainee sees one schedule, including a detailed three-day outlook. The worker replans only affected sessions that have yet to take place.
 
 ### Report and Review
 
 1. The API verifies access and accepts the report with its evidence. It confirms success only after required files and the report are available.
-2. The backend credits a reported workout immediately. A claim about a criterion goes to the trainer. A single effort can contribute to several measurements.
-3. The weekly summary highlights exceptions and pending decisions. The trainer can act at any time. Only the trainer can grant exceptions, change levels, pause training, or close a program.
+2. The backend credits a reported workout immediately. It sends activity reports and criterion claims to the trainer for approval. The [credit rules](data_model.md#reports-and-credit) cover substitute activities.
+3. The trainer can resolve pending decisions at any time. Training continues without a weekly sign-off.
 
 ### Deliver Scheduled Work
 
 A recurring worker finds due tasks using the program’s local schedule. Before sending, it checks the current program state, recipient, notification limits, and prior delivery attempts. The app keeps the plan and review available even when phone delivery fails.
 
-A pause suppresses obligations and reminders while preserving pending reviews. A state change can still notify the trainee. Closure cancels future work and preserves access to the completed program.
+| Trigger | Recipient and Behavior |
+| --- | --- |
+| Scheduled workout | The trainee receives the day’s plan. The worker checks for [missed commitments](../discovery/use_cases.md#usecase-7-address-missed-commitments) before the next daily update. |
+| [Weekly check-in](../discovery/use_cases.md#usecase-4-conduct-a-weekly-review) | Both people receive a notification. The trainer sees results and pending decisions first. The trainee sees the upcoming plan first. |
+| [Pause or return](../discovery/use_cases.md#usecase-8-pause-and-resume-training) | The trainee receives both state changes even when routine reminders are suspended. Returning includes a revised schedule for the rest of the week. |
+| Level change | The trainee receives the revised schedule for the rest of the week. |
+| Program closure | The worker cancels outstanding jobs and sends no further reminders or summaries. |
 
-## Failure Boundaries
+## Failure Handling
 
 | Failure | Expected Behavior |
 | --- | --- |
-| A request is retried after a lost response. | Return the original result for the same submission. Give credit once. |
-| A worker stops after saving the plan. | Resume pending delivery without regenerating the plan. |
-| A provider returns an unusable workout. | Keep any compatible approved work and retry generation within a limit. Surface unresolved conflicts. |
-| The platform prevents timely reporting. | Record the affected obligation and allow recovery without a miss or penalty. |
-| A reminder arrives after a plan change. | Opening it retrieves the current plan. Suppress obsolete messages still waiting to be sent. |
-
-## Design Boundaries
-
-The [discovery decisions](../discovery/goals.md) govern the division of responsibility. The backend applies measurable rules, tracks qualifying periods, and enforces evidence requirements and notification limits. The generator suggests training plans within those constraints. The trainer retains authority over coaching decisions.
+| A request is retried after a lost response. | The API returns the original submission result without duplicating credit. |
+| A worker stops after saving the plan. | The worker resumes delivery without regenerating the plan. |
+| A provider returns an unusable workout. | The worker keeps compatible work, limits retries, and flags unresolved conflicts for the trainer. |
+| A confirmed platform failure prevents training or reporting. | The backend protects the affected obligation from penalties and allows a retry, even after the deadline. This includes failure to deliver a compatible workout. The program stays active unless the trainer pauses it. |
+| A reminder arrives after a plan change. | Opening it retrieves the current plan. The worker suppresses obsolete messages still waiting to be sent. |

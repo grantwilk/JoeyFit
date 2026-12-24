@@ -6,8 +6,8 @@ Sign-in establishes identity. The [coaching relationship](data_model.md) determi
 
 1. An administrator provisions trainer accounts through the identity provider. Public trainer registration is disabled.
 2. The trainer invites the trainee by email before or after planning. The application records the intended address and a single-use, expiring invitation for that relationship.
-3. The recipient signs in through the identity provider. The backend checks the verified email against the invitation and binds the provider’s stable account identifier to the relationship.
-4. Accept the invitation and bind the account in one operation. Joining alone creates no training obligations.
+3. The recipient signs in through the identity provider. The backend checks that the verified email matches the invitation.
+4. The backend accepts the invitation and links the provider’s stable account identifier to the relationship in one operation. Joining alone creates no training obligations.
 
 An expired, revoked, or already used invitation cannot grant access. A mismatched account can switch accounts without seeing training details. Reissuing an invitation invalidates the old one. Keep invitation secrets out of logs and store only a digest for validation.
 
@@ -15,7 +15,7 @@ An expired, revoked, or already used invitation cannot grant access. A mismatche
 
 | Resource | Trainee | Trainer |
 | --- | --- | --- |
-| Shared starting information and limits | View and update permitted personal fields. | Review and edit shared inputs for their trainee. |
+| Shared starting information and limits | Update the [shared training context](data_model.md#records-and-ownership) and training limits. | Review and edit shared inputs for their trainee. |
 | Program and schedule | Read the assigned plan and upcoming work. | Set commitments, override workouts, and control program and level changes. |
 | Reports and evidence | Submit and view personal records. The [trainee stories](../discovery/user_stories.md#trainee) define when corrections and late submissions are allowed. | Inspect evidence for their trainee and remove invalid workout credit. |
 | Criteria | Report progress and view decisions. | Evaluate claims, return them to unmet, and grant exceptions. |
@@ -26,18 +26,18 @@ The backend checks the authenticated account, relationship, requested action, an
 
 ## Sign-In and Sessions
 
-Use managed sign-in with the [authorization code flow and PKCE](https://docs.aws.amazon.com/cognito/latest/developerguide/using-pkce-in-authorization-code.html). The backend verifies the sign-in response, including state, nonce, issuer, audience, signature, and expiry, using maintained libraries. Keep provider credentials and tokens out of browser storage.
+Managed sign-in uses the [authorization code flow and PKCE](https://docs.aws.amazon.com/cognito/latest/developerguide/using-pkce-in-authorization-code.html). The backend verifies the sign-in response, including state, nonce, issuer, audience, signature, and expiry, using maintained libraries. Provider credentials and tokens stay out of browser storage.
 
-The browser receives a secure, HTTP-only, same-site session cookie. Rotate the session on sign-in and enforce expiry on the server. Apply [CSRF protection](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html) to state changes. A phone and desktop can have separate sessions for the same account.
+The browser receives a secure, HTTP-only, same-site session cookie. The server rotates the session on sign-in, enforces expiry, and applies [CSRF protection](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html) to state changes. A phone and desktop can have separate sessions for the same account.
 
 ## Private Data and Recovery
 
-- Check access before accepting or serving evidence. Keep objects private and exclude sensitive responses from shared caches and service worker storage.
-- Associate each push subscription with its account and device. Keep private evidence and training limitations off the lock screen. Recheck access when a notification opens.
-- On sign-out, end the local session and detach that device’s subscription. On a lost device, allow the account holder to revoke its access from another session.
-- Use the identity provider’s recovery process. Recovery restores the same account and relationship. A new account with a matching email does not inherit program history.
-- Give background jobs only the records needed for their task. Keep credentials, invitation links, evidence, and private notes out of diagnostic logs.
+- The API checks access before accepting or serving private evidence. Shared caches and service workers exclude sensitive responses.
+- Lock screen notifications omit evidence and training limits. Opening a notification triggers a fresh access check.
+- Signing out ends the local session and detaches that device’s subscription. Account holders can revoke a lost device’s access from another session.
+- Identity provider recovery restores the same account and relationship. A new account with a matching email does not inherit program history.
+- Background jobs receive only the records needed for their task. Diagnostic logs must exclude credentials, invitation links, evidence, private notes, and model prompts.
 
 ## Access Checks
 
-Test a forwarded invitation, a reused invitation, an unrelated account requesting an evidence file, and a trainee attempting a trainer-only action. Each must fail without exposing another person’s information. Verify that recovery restores prior history and that a revoked session cannot retrieve it.
+Access checks reject an invitation used by the wrong account, a second use of the same invitation, an unrelated account requesting evidence, and a trainee attempting a trainer-only action. Each rejection protects the other person’s information. A revoked session cannot retrieve history after recovery.

@@ -8,14 +8,14 @@ The system uses one web application, one Python codebase, and managed services i
 | --- | --- | --- |
 | Client | TypeScript, React, and Vite as a progressive web app | Share one interface across Android, iOS, and desktop. Browser installation and notification behavior need device testing. |
 | Web delivery | CloudFront with a private S3 origin for static assets | Serve the application and route API requests under one origin. Disable caching for authenticated responses. |
-| API | Python, FastAPI, Mangum, API Gateway HTTP API, and Lambda | Keep HTTP handlers thin and reuse Python training logic in the worker. Verify startup latency and upload limits. |
+| API | Python, FastAPI, Mangum, API Gateway HTTP API, and Lambda | The API and worker share training rules outside the HTTP request handlers. Startup latency and upload limits affect report submission. |
 | Background work | EventBridge Scheduler invoking a separate Lambda entry point | A recurring check handles due work without a continuously running server. Track individual job outcomes separately from scheduler invocation. |
 | Records | DynamoDB on demand | Conditional writes and [transactions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transactions.html) support version checks and atomic updates. Cross-program analysis takes more planning than relational queries. |
 | Evidence | Separate private S3 storage | Keep binary files outside program records. File retention and recovery drive long-term cost. |
 | Identity | Cognito user pool with managed sign-in | Delegate credentials and recovery while the application owns [coaching permissions](authentication.md). |
 | Notifications | Web Push and a service worker | Reach installed phones without store distribution. Delivery depends on permissions and the device. |
 | Generation | A Python adapter to a managed model | Keep provider-specific code out of training rules. Select a model only after comparing output quality, input handling, latency, and cost. |
-| Deployment and diagnostics | AWS SAM, CloudFormation, and CloudWatch | Keep infrastructure reproducible and logs bounded. Exclude evidence, personal notes, and model prompts from logs. |
+| Deployment and diagnostics | AWS SAM, CloudFormation, and CloudWatch | Infrastructure templates make deployments repeatable. Log retention limits control costs and [privacy rules](authentication.md#private-data-and-recovery) govern log content. |
 
 ## Validation Criteria
 
@@ -27,7 +27,7 @@ The system uses one web application, one Python codebase, and managed services i
 | Can a model run within the worker’s limits? | Measure generation and retry time on representative fictional programs. Reject outputs that violate restrictions or arrive after the plan changes. |
 | Can evidence be submitted reliably? | Try representative phone photos on a slow connection and retry after interruption. Verify a single report and no duplicate credit. |
 
-## Cost Envelope
+## Monthly Cost Target
 
 Use **about $10 per month** as the cost target for a reference workload of one trainer and one trainee. Validate it using [AWS pricing estimates](https://calculator.aws/) for the intended region without assuming promotional credits.
 
