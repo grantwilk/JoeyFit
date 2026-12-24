@@ -1,29 +1,20 @@
-# Agent Guide
+# Agent Rules
 
-## Start Here
+## Getting Started
 
-- Read [README.md](README.md) and the linked vision, milestones, and user stories. The pilot serves one trainer and one trainee who already work together.
-- Treat this repository as public. Use role names and fictional examples. Keep personal details, real training records, and credentials out of commits and GitHub discussions.
+This fitness platform helps trainers and trainees plan activities and review progress together. The private pilot supports one pair who already work together.
 
-## Collaborate
+- Use the [README](README.md) to find the vision, milestones, and user stories.
+- Keep the maintainer involved in discovery and design. Ask free-form questions in chat with enough context to explain the trade-offs and your recommendation.
+- Treat the repository as public. Use role names and fictional examples. Never publish personal details, real training records, or credentials.
 
-- Work closely with the maintainer during discovery and design. Ask free-form questions in chat with context, trade-offs, and a recommendation.
-- Before implementation, agree on the outcome, scope, and how to verify it. Own the implementation and checks. The maintainer supplies real-world feedback and makes the final call.
+## Workflow
 
-## Make Changes
-
-- Read the GitHub issue and discussion or [create an issue](.github/ISSUE_TEMPLATE/task.md). Assign it to the maintainer and mark it **In Progress**.
-- Branch from the latest `main` as `codex/<issue-number>-<short-description>`. Commit and push only on that branch.
-- Keep changes focused. Link to existing material instead of repeating it. Use Title Case for headings.
-- Group [user stories](docs/discovery/user_stories.md) by actor. Keep IDs stable and numerically ordered. Link milestones in the table.
-
-## Verify
-
-- For documentation, check links, rendered tables, and consistency across files.
-- For functional changes, run the project’s formatter, linter, and unit tests before committing. Check each affected role’s experience, a failure case, and downstream effects. Report any gaps.
-
-## Hand Off
-
-- Review the diff and open a draft PR using the [PR template](.github/pull_request_template.md). Link the issue and turn each risk into a specific question for human review.
-- Mark the issue **In Review**, share the PR link, and stop. Review is human-led. Do not wait for bots or poll for replies.
-- Apply feedback on the same branch. Squash merge only with explicit permission. After merge, confirm the issue is closed and remove **In Review**.
+- Always use the [issue template](.github/ISSUE_TEMPLATE/task.md) and [pull request template](.github/pull_request_template.md) when creating issues and PRs.
+- Link each PR to a GitHub issue assigned to the maintainer. Use **In Progress** during development and **In Review** during review. Clear the review label when the issue closes.
+- Branch from the latest `main` using `codex/<issue-number>-<short-description>`. Commit and push only to that branch, including review fixes.
+- Agree on scope and acceptance criteria with the maintainer before implementation.
+- Check documentation links, rendered tables, and consistency. For functional changes, run the project’s formatter, linter, and unit tests before committing. Verify affected roles and downstream behavior.
+- Default to draft PRs. Report validation gaps and flag every risk as a specific question for human review.
+- Share the PR link and stop. Do not wait for automated reviewers or poll for replies.
+- Never merge without explicit permission. Use squash merge only.
