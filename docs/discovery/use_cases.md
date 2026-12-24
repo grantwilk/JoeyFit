@@ -4,8 +4,6 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ## USECASE-1: Establish a Program
 
-The trainer and trainee agree on a starting point, a target, and how to recognize success. The trainer builds or refines the program and approves the first level so training can begin once the trainee joins.
-
 ### Starting Conditions
 
 - The trainer is preparing a program for an existing trainee.
@@ -42,8 +40,6 @@ The trainer and trainee agree on a starting point, a target, and how to recogniz
 
 ## USECASE-2: Onboard a Trainee
 
-The trainer invites someone they already coach, and the pair confirm the information needed to personalize training. The trainee sets up access and notifications so they can follow the plan as soon as the first level is ready.
-
 ### Starting Conditions
 
 - The trainer and trainee already work together.
@@ -76,8 +72,6 @@ The trainer invites someone they already coach, and the pair confirm the informa
 - [Trainer](user_stories.md#trainer): STORY-TRAINER-9, STORY-TRAINER-12
 
 ## USECASE-3: Follow a Training Week
-
-The trainee reviews the week’s commitments, completes any scheduled workouts and assigned activities, and reports progress. The trainer reviews the results and decides whether to continue at the current level, advance, or revisit an earlier one.
 
 ### Starting Conditions
 
@@ -117,3 +111,228 @@ A proposed weekly digest would summarize outstanding activities and scheduled wo
 
 - [Trainee](user_stories.md#trainee): STORY-TRAINEE-3, STORY-TRAINEE-7, STORY-TRAINEE-8, STORY-TRAINEE-15, STORY-TRAINEE-18, STORY-TRAINEE-21, STORY-TRAINEE-26, STORY-TRAINEE-27
 - [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-5, STORY-TRAINER-10, STORY-TRAINER-12, STORY-TRAINER-14
+
+## USECASE-4: Conduct a Weekly Review
+
+### Starting Conditions
+
+- The trainer and trainee have agreed on commitments for the review period.
+- The trainer can see the plan and any submitted reports.
+
+### Main Path
+
+1. The trainer compares planned work with reported results and checks outstanding decisions.
+2. The trainer reviews the evidence against the agreed criteria.
+3. The pair discuss progress, setbacks, and changes in circumstances.
+4. The trainer recognizes progress and confirms or revises the plan.
+
+### Other Paths
+
+| Condition | Response |
+| --- | --- |
+| Evidence is unclear. | The trainer explains what is missing. The trainee can amend the original report for another review. |
+| No reports were submitted. | The pair establish whether work was missed, paused, or completed but unreported. |
+| The evidence supports a level change. | The trainer evaluates progression in USECASE-5 or regression in USECASE-9. |
+
+### Outcome
+
+- The trainee knows what to continue or change.
+- Both people know which decisions still need evidence.
+
+### Related Stories
+
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-4, STORY-TRAINEE-5, STORY-TRAINEE-18
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-6, STORY-TRAINER-14, STORY-TRAINER-16
+
+## USECASE-5: Complete a Level
+
+### Starting Conditions
+
+- The current level has defined completion criteria.
+- The trainer is reviewing the trainee’s readiness to advance.
+
+### Main Path
+
+1. The trainer checks each criterion against the relevant measurements, activities, or assessments.
+2. The trainer verifies that earlier foundations still meet their maintenance criteria.
+3. The trainer confirms completion and explains what the trainee has achieved.
+4. If the next level is ready, the trainer authorizes progression and explains the new expectations.
+
+### Other Paths
+
+| Condition | Response |
+| --- | --- |
+| A criterion remains unmet. | The trainee stays at the current level and learns what remains to be demonstrated. |
+| An earlier foundation has lapsed. | The trainer reassesses that foundation using USECASE-9. |
+| The next level is incomplete or absent. | The trainer checks the program target. If it remains unmet, the trainer must prepare the next level before promotion. |
+| The program target appears satisfied. | The trainer evaluates program completion separately in USECASE-10. |
+
+### Outcome
+
+- The trainee knows which criteria they have met.
+- The current level changes only with trainer approval.
+
+### Related Stories
+
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-1, STORY-TRAINEE-2, STORY-TRAINEE-5
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-2, STORY-TRAINER-4, STORY-TRAINER-5
+
+## USECASE-6: Maintain Earlier Levels
+
+### Starting Conditions
+
+- The trainee has progressed beyond at least one level.
+- An earlier level has an ongoing maintenance criterion.
+
+### Main Path
+
+1. The platform identifies which maintenance criteria the current training plan already covers.
+2. The platform incorporates any additional maintenance exercises into the scheduled workout within the trainee’s limits.
+3. The trainee completes the workout and submits one report.
+4. The trainer reviews the same evidence against each applicable criterion.
+
+### Other Paths
+
+| Condition | Response |
+| --- | --- |
+| The trainer allows an activity to replace a workout. | One report can satisfy the activity requirement and count toward the workout schedule. |
+| An activity does not qualify as a substitute. | Completing it leaves the scheduled workout outstanding. |
+| Training limits prevent the planned work. | The trainer adjusts the plan within those limits or discusses a pause with the trainee. |
+
+### Outcome
+
+- The trainee reports each effort once.
+- The trainer can distinguish current progress from ongoing maintenance.
+
+### Related Stories
+
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-7, STORY-TRAINEE-15, STORY-TRAINEE-28
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-5, STORY-TRAINER-10, STORY-TRAINER-12, STORY-TRAINER-20
+
+## USECASE-7: Address Missed Commitments
+
+### Starting Conditions
+
+- A scheduled commitment is due or an agreed performance target is ready for review.
+- The program was active during the relevant period.
+
+### Main Path
+
+1. The platform marks a scheduled workout missed if required evidence is absent at the end of the day.
+2. The trainee receives direct feedback about the gap and the next opportunity to resume.
+3. The trainer reviews the pattern and discusses any obstacles with the trainee.
+4. The trainer decides whether the plan or the current level needs to change.
+
+### Other Paths
+
+| Condition | Response |
+| --- | --- |
+| The trainee completed the work but omitted evidence. | The trainee can supplement the report for trainer review. |
+| A submission failed. | The platform identifies the failure and helps the trainee recover the submission. |
+| Work was reported but performance fell below target. | Feedback identifies the shortfall while preserving the completed work. |
+| The trainee does not respond. | Automated follow-up stops at the notification limit. Further follow-up belongs to the trainer. |
+
+### Outcome
+
+- The trainee has a clear way to resume.
+- A miss alone never changes the trainee’s level.
+
+### Related Stories
+
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-9, STORY-TRAINEE-18, STORY-TRAINEE-21, STORY-TRAINEE-26
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-6, STORY-TRAINER-8, STORY-TRAINER-14
+
+## USECASE-8: Pause and Resume Training
+
+### Starting Conditions
+
+- The pair agree to take a break from an active program.
+
+### Main Path
+
+1. Either person pauses the program using the shared controls.
+2. The platform suspends training obligations and reminders while preserving progress toward each criterion.
+3. When the pair agree to resume, either person resumes the program.
+4. The platform continues the plan from the point of interruption using current training limits.
+
+### Other Paths
+
+| Condition | Response |
+| --- | --- |
+| The break interrupts a qualifying period. | Time already earned still counts. The break neither advances nor resets the qualifying period. |
+| The trainee’s circumstances have changed. | The pair update shared limitations. The trainer reassesses the plan before incompatible work resumes. |
+
+### Outcome
+
+- Both people see the same program status.
+- The break adds no missed workouts.
+- A pause alone leaves the trainee’s level unchanged.
+
+### Related Stories
+
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-16, STORY-TRAINEE-17
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-12, STORY-TRAINER-15
+
+## USECASE-9: Reestablish an Earlier Foundation
+
+### Starting Conditions
+
+- Evidence or changed circumstances call an earlier foundation into question.
+
+### Main Path
+
+1. The trainer reviews the affected criteria with the trainee.
+2. If the foundation has lapsed, the trainer selects the earlier level to revisit and explains why.
+3. The trainer identifies which prior results still count and what the trainee must demonstrate again.
+4. The platform adapts upcoming work to the selected level and current restrictions.
+5. Once the foundation is restored, the trainer reassesses readiness to advance using USECASE-5.
+
+### Other Paths
+
+| Condition | Response |
+| --- | --- |
+| The trainer confirms the foundation still holds. | The trainee stays at the current level. The trainer can adjust the plan if needed. |
+| The trainee needs a break. | The pair can pause under USECASE-8 without assuming regression is necessary. |
+| Earlier results still establish intermediate levels. | The trainer can use those results when deciding where the trainee should resume. |
+
+### Outcome
+
+- Historical results remain intact.
+- The trainee knows which foundation needs attention.
+- The trainer determines what qualifies the trainee to return.
+
+### Related Stories
+
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-2, STORY-TRAINEE-5, STORY-TRAINEE-16
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-5, STORY-TRAINER-6, STORY-TRAINER-12
+
+## USECASE-10: Complete a Program
+
+### Starting Conditions
+
+- The program has a target state with verifiable criteria.
+- The trainer is evaluating whether the trainee has reached that state.
+
+### Main Path
+
+1. The pair review progress against the program target, including any ongoing habits it requires.
+2. The trainer confirms that the evidence satisfies the target criteria and closes the program.
+3. The trainee reviews what they have achieved and decides with the trainer how to sustain it.
+
+### Other Paths
+
+| Condition | Response |
+| --- | --- |
+| The last defined level is complete but the target remains unmet. | The program stays open. The trainer identifies the remaining gap and updates the plan. |
+| The trainee wants continued coaching. | The pair establish a new program using USECASE-1. Its target can be maintenance or further progress. |
+| The trainee chooses to continue independently. | The trainee can finish without enrolling in another program. |
+
+### Outcome
+
+- The completed program retains its history.
+- The completed program generates no further workouts or reminders.
+
+### Related Stories
+
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-5, STORY-TRAINEE-25
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-2, STORY-TRAINER-5
