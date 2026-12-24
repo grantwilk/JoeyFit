@@ -6,15 +6,16 @@ The system uses one web application, one Python codebase, and managed services i
 
 | Responsibility | Choice | Reason and Trade-Off |
 | --- | --- | --- |
-| Client | TypeScript, React, and Vite as a progressive web app | Share one interface across Android, iOS, and desktop. Browser installation and notification behavior need device testing. |
+| Training Web App | TypeScript, React, and Vite as a progressive web app | Share one interface across Android, iOS, and desktop. Browser installation and notification behavior need device testing. |
 | Web delivery | CloudFront with a private S3 origin for static assets | Serve the application and route API requests under one origin. Disable caching for authenticated responses. |
-| API | Python, FastAPI, Mangum, API Gateway HTTP API, and Lambda | The API and worker share training rules outside the HTTP request handlers. Startup latency and upload limits affect report submission. |
-| Background work | EventBridge Scheduler invoking a separate Lambda entry point | A recurring check handles due work without a continuously running server. Track individual job outcomes separately from scheduler invocation. |
-| Records | DynamoDB on demand | Conditional writes and [transactions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transactions.html) support version checks and atomic updates. Cross-program analysis takes more planning than relational queries. |
-| Evidence | Separate private S3 storage | Keep binary files outside program records. File retention and recovery drive long-term cost. |
-| Identity | Cognito user pool with managed sign-in | Delegate credentials and recovery while the application owns [coaching permissions](authentication.md). |
-| Notifications | Web Push and a service worker | Reach installed phones without store distribution. Delivery depends on permissions and the device. |
-| Generation | A Python adapter to a managed model | Keep provider-specific code out of training rules. Select a model only after comparing output quality, input handling, latency, and cost. |
+| Training API | Python, FastAPI, Mangum, API Gateway HTTP API, and Lambda | The API and coordinator share the Training Rules Library. Startup latency and upload limits affect report submission. |
+| Job Timer | EventBridge Scheduler | Starts the coordinator periodically. A successful invocation does not guarantee that a job completed. |
+| Workout and Notification Coordinator | Separate Python Lambda entry point | Runs due jobs without a continuously running server. |
+| Training Database | DynamoDB on demand | Conditional writes and [transactions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transactions.html) support version checks and atomic updates. Cross-program analysis takes more planning than relational queries. |
+| Evidence File Store | Separate private S3 storage | Keep binary files outside program records. File retention and recovery drive long-term cost. |
+| Sign-In Provider | Cognito user pool with managed sign-in | Delegate credentials and recovery while the application owns [coaching permissions](authentication.md). |
+| Push Notification Service | Web Push and a browser service worker | Reach installed phones without store distribution. Delivery depends on permissions and the device. |
+| Program and Workout Generator | A Python adapter to a managed model | Keep provider-specific code out of training rules. Select a model only after comparing output quality, input handling, latency, and cost. |
 | Deployment and diagnostics | AWS SAM, CloudFormation, and CloudWatch | Infrastructure templates make deployments repeatable. Log retention limits control costs and [privacy rules](authentication.md#private-data-and-recovery) govern log content. |
 
 ## Validation Criteria
@@ -24,7 +25,7 @@ The system uses one web application, one Python codebase, and managed services i
 | Can Android and iOS devices receive the daily plan? | Test permission, delivery with the app closed, opening the right workout, and restoring notifications after permission loss. Start with Android. On iOS, test [Home Screen installation and a user-initiated permission request](https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/). |
 | Can the trainer switch devices? | Edit a plan on desktop and verify that a previously opened phone session sees the new revision before acting. |
 | Can the records support weekly review? | Demonstrate a week of planned and reported work, pending claims, and earlier maintenance from one program without scanning unrelated records. |
-| Can a model run within the worker’s limits? | Measure generation and retry time on representative fictional programs. Reject outputs that violate restrictions or arrive after the plan changes. |
+| Can a model run within the coordinator’s runtime limit? | Measure generation and retry time on representative fictional programs. Reject outputs that violate restrictions or arrive after the plan changes. |
 | Can evidence be submitted reliably? | Try representative phone photos on a slow connection and retry after interruption. Verify a single report and no duplicate credit. |
 
 ## Monthly Cost Target
