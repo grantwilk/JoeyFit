@@ -14,7 +14,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 1. The trainer and trainee describe the starting state and agree on a target state. The target can be a sustainable routine, an achievement, or both.
 2. The trainer specifies how to verify the target. If the criteria are too vague to assess, the platform prompts the trainer to clarify them before approval.
-3. The platform proposes levels and criteria. The trainer reviews the proposal and can add, change, or remove levels.
+3. The platform proposes levels and criteria. The trainer reviews the proposal and can add, change, or remove levels throughout the program.
 4. For the first level, the trainer defines its purpose, completion criteria, and any maintenance criteria. They assign any required activities and specify whether to generate workouts and what guidance to follow.
 5. The trainer approves the first level.
 
@@ -35,7 +35,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 ### Related Stories
 
 - [Trainee](user_stories.md#trainee): STORY-TRAINEE-1, STORY-TRAINEE-13
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-1, STORY-TRAINER-2, STORY-TRAINER-5, STORY-TRAINER-9, STORY-TRAINER-10
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-1, STORY-TRAINER-2, STORY-TRAINER-5, STORY-TRAINER-9, STORY-TRAINER-10, STORY-TRAINER-26, STORY-TRAINER-27, STORY-TRAINER-28, STORY-TRAINER-29
 
 ## USECASE-2: Onboard a Trainee
 
@@ -76,11 +76,11 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 - The trainee has joined an active program.
 - The current level sets the week’s requirements.
-- Maintenance criteria from earlier levels still apply.
+- Any maintenance criteria from earlier levels still apply.
 
 ### Main Path
 
-1. The trainee checks the weekly summary from USECASE-4 for scheduled workouts, outstanding activities, and the time each requires.
+1. The weekly summary in USECASE-4 shows scheduled workouts, outstanding activities, and time estimates. The trainee can see detailed plans for the next three days.
 2. The platform generates any scheduled workouts using the trainer’s guidance and current restrictions. It combines applicable maintenance work into the same sessions.
 3. The trainee follows each applicable path below. Workouts and activities can occur independently or in the same week.
 4. The trainer reviews reported results, evidence, and gaps. The trainee can correct a report or supplement evidence without logging the same work twice.
@@ -89,7 +89,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 | Condition | Response |
 | --- | --- |
-| A workout is scheduled. | The trainee receives the day’s plan in a notification that may also preview upcoming sessions. They complete the workout and submit one report with supporting evidence. |
+| A workout is scheduled. | The workout notification gives the day’s plan and may preview upcoming sessions. The trainee reviews exercise guidance as needed and submits one report with evidence after the workout. |
 | A workout or its evidence is still outstanding later that day. | The trainee can receive one optional reminder. |
 | A trainer-assigned activity is outstanding. | The trainee sees it until they can complete it, then submits an explanation or evidence for trainer review. A pending activity alone does not trigger daily workout reminders. |
 | The trainee reports meeting a criterion. | The trainer can receive an immediate alert or review the report in the weekly summary. The same process applies to level and program criteria. |
@@ -106,8 +106,8 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Related Stories
 
-- [Trainee](user_stories.md#trainee): STORY-TRAINEE-3, STORY-TRAINEE-7, STORY-TRAINEE-8, STORY-TRAINEE-15, STORY-TRAINEE-18, STORY-TRAINEE-21, STORY-TRAINEE-26, STORY-TRAINEE-27
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-5, STORY-TRAINER-8, STORY-TRAINER-10, STORY-TRAINER-12, STORY-TRAINER-14, STORY-TRAINER-24
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-3, STORY-TRAINEE-6, STORY-TRAINEE-7, STORY-TRAINEE-8, STORY-TRAINEE-15, STORY-TRAINEE-18, STORY-TRAINEE-21, STORY-TRAINEE-26, STORY-TRAINEE-27, STORY-TRAINEE-32, STORY-TRAINEE-35
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-5, STORY-TRAINER-8, STORY-TRAINER-10, STORY-TRAINER-12, STORY-TRAINER-14, STORY-TRAINER-24, STORY-TRAINER-28
 
 ## USECASE-4: Conduct a Weekly Review
 
@@ -140,8 +140,8 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Related Stories
 
-- [Trainee](user_stories.md#trainee): STORY-TRAINEE-3, STORY-TRAINEE-5, STORY-TRAINEE-18
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-6, STORY-TRAINER-8, STORY-TRAINER-14, STORY-TRAINER-16, STORY-TRAINER-24
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-3, STORY-TRAINEE-5, STORY-TRAINEE-18, STORY-TRAINEE-32, STORY-TRAINEE-35
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-6, STORY-TRAINER-8, STORY-TRAINER-14, STORY-TRAINER-16, STORY-TRAINER-24, STORY-TRAINER-30
 
 ## USECASE-5: Complete a Level
 
@@ -177,8 +177,8 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Related Stories
 
-- [Trainee](user_stories.md#trainee): STORY-TRAINEE-1, STORY-TRAINEE-2, STORY-TRAINEE-3, STORY-TRAINEE-5
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-2, STORY-TRAINER-4, STORY-TRAINER-5, STORY-TRAINER-8, STORY-TRAINER-16
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-1, STORY-TRAINEE-2, STORY-TRAINEE-3, STORY-TRAINEE-5, STORY-TRAINEE-33, STORY-TRAINEE-34, STORY-TRAINEE-35
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-2, STORY-TRAINER-4, STORY-TRAINER-5, STORY-TRAINER-8, STORY-TRAINER-16, STORY-TRAINER-24, STORY-TRAINER-31, STORY-TRAINER-32
 
 ## USECASE-6: Maintain Earlier Levels
 
@@ -213,7 +213,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 ### Related Stories
 
 - [Trainee](user_stories.md#trainee): STORY-TRAINEE-7, STORY-TRAINEE-15, STORY-TRAINEE-28
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-5, STORY-TRAINER-10, STORY-TRAINER-12, STORY-TRAINER-20
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-5, STORY-TRAINER-10, STORY-TRAINER-12, STORY-TRAINER-20, STORY-TRAINER-21, STORY-TRAINER-28, STORY-TRAINER-33
 
 ## USECASE-7: Address Missed Commitments
 
@@ -281,7 +281,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Related Stories
 
-- [Trainee](user_stories.md#trainee): STORY-TRAINEE-16, STORY-TRAINEE-17
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-16, STORY-TRAINEE-17, STORY-TRAINEE-34
 - [Trainer](user_stories.md#trainer): STORY-TRAINER-12, STORY-TRAINER-15, STORY-TRAINER-22
 
 ## USECASE-9: Reestablish an Earlier Foundation
@@ -316,8 +316,8 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Related Stories
 
-- [Trainee](user_stories.md#trainee): STORY-TRAINEE-2, STORY-TRAINEE-5, STORY-TRAINEE-16
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-5, STORY-TRAINER-6, STORY-TRAINER-12, STORY-TRAINER-21, STORY-TRAINER-23
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-2, STORY-TRAINEE-5, STORY-TRAINEE-16, STORY-TRAINEE-34
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-5, STORY-TRAINER-6, STORY-TRAINER-12, STORY-TRAINER-21, STORY-TRAINER-23, STORY-TRAINER-34
 
 ## USECASE-10: Complete a Program
 
@@ -347,5 +347,5 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Related Stories
 
-- [Trainee](user_stories.md#trainee): STORY-TRAINEE-25, STORY-TRAINEE-30, STORY-TRAINEE-31
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-25, STORY-TRAINEE-30, STORY-TRAINEE-31, STORY-TRAINEE-35
 - [Trainer](user_stories.md#trainer): STORY-TRAINER-2, STORY-TRAINER-8, STORY-TRAINER-14, STORY-TRAINER-24, STORY-TRAINER-25

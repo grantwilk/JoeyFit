@@ -12,13 +12,15 @@ Trainers need to understand what happened between conversations. Reconstructing 
 
 The trainee and trainer agree on measurable commitments and how to verify them. For example, a trainee might commit to two sessions a week. Training for an event can give those sessions a purpose, but building a regular routine is enough reason to start.
 
-The platform turns those commitments into manageable activities, helps the trainee plan ahead, and makes it easy to share what they did and where they struggled. The trainer can review that evidence and adjust the plan with the trainee.
+The trainer breaks the path from the trainee’s starting point to their target into manageable levels. Some levels call for scheduled workouts. Others may only require the trainee to complete an activity and share the result.
+
+The platform plans workouts within the trainer’s guidance and makes the week ahead easy to understand. The trainee reports each effort once. The trainer sees the evidence and any gaps, then decides when to step in or change levels.
 
 ## What Success Looks Like
 
 - Trainees recognize what regular exercise does for them and can resume after a setback.
 - Trainees can sustain their routine even when they no longer need the platform.
-- Trainers can offer informed, personal guidance without overseeing every activity.
+- Trainers can offer informed, personal guidance without planning or supervising every workout.
 - Developers can support different training programs while keeping the platform reliable and affordable to run.
 
-Explore the [goals and non-goals](goals.md) and [user stories](user_stories.md).
+Explore the [goals and non-goals](goals.md), [user stories](user_stories.md), and [program use cases](use_cases.md).
