@@ -254,20 +254,22 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Starting Conditions
 
-- The pair agree to take a break from an active program.
+- The trainer and trainee agree outside the platform to take a break.
 
 ### Main Path
 
-1. Either person pauses the program using the shared controls.
-2. The platform suspends training obligations and reminders while preserving progress toward each criterion.
-3. When the pair agree to resume, either person resumes the program.
+1. The trainer pauses the active program.
+2. The platform notifies the trainee and suspends all obligations and reminders.
+3. The trainer resumes training when the pair agree to return.
 4. The platform replans from the point of interruption using current training limits.
-5. The trainee receives a revised schedule for the rest of the week.
+5. The platform notifies the trainee that training has resumed and sends the revised schedule for the rest of the week.
 
 ### Other Paths
 
 | Condition | Response |
 | --- | --- |
+| The pair know the dates in advance. | In M2, the trainer can schedule the pause and resumption. The trainee receives a notification as each takes effect. |
+| Activities or approvals are pending. | They remain open. The trainee may submit work and the trainer may review it voluntarily during the pause. |
 | The break interrupts a qualifying period. | Time already earned still counts. The break neither advances nor resets the qualifying period. |
 | The trainee’s circumstances have changed. | The pair update shared limitations. The trainer reassesses the plan before incompatible work resumes. |
 
@@ -280,7 +282,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 ### Related Stories
 
 - [Trainee](user_stories.md#trainee): STORY-TRAINEE-16, STORY-TRAINEE-17
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-12, STORY-TRAINER-15
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-12, STORY-TRAINER-15, STORY-TRAINER-22
 
 ## USECASE-9: Reestablish an Earlier Foundation
 
@@ -290,20 +292,21 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Main Path
 
-1. The trainer reviews the affected criteria with the trainee.
-2. If the foundation has lapsed, the trainer selects the earlier level to revisit and explains why.
-3. The trainer identifies which prior results still count and what the trainee must demonstrate again.
+1. The trainer compares results with each maintenance criterion on the dashboard.
+2. If a foundation has lapsed, the trainer discusses the setback and the path back with the trainee outside the platform.
+3. The trainer selects the level to revisit and decides what the trainee must demonstrate again.
 4. The platform adapts upcoming work to the selected level and current restrictions.
 5. The trainee receives a revised schedule for the rest of the week.
-6. Once the foundation is restored, the trainer reassesses readiness to advance using USECASE-5.
+6. Once the foundation is restored, the trainer chooses where the trainee resumes and the platform refreshes the schedule.
 
 ### Other Paths
 
 | Condition | Response |
 | --- | --- |
+| A maintenance criterion goes unmet. | In M2, the platform alerts the trainer. It neither recommends nor initiates a level change. |
 | The trainer confirms the foundation still holds. | The trainee stays at the current level. The trainer can adjust the plan if needed. |
-| The trainee needs a break. | The pair can pause under USECASE-8 without assuming regression is necessary. |
-| Earlier results still establish intermediate levels. | The trainer can use those results when deciding where the trainee should resume. |
+| The trainee needs a break. | The trainer can pause training by agreement under USECASE-8. |
+| Earlier results still establish intermediate levels. | The trainer can return the trainee directly to their previous level without repeating those levels. |
 
 ### Outcome
 
@@ -314,7 +317,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 ### Related Stories
 
 - [Trainee](user_stories.md#trainee): STORY-TRAINEE-2, STORY-TRAINEE-5, STORY-TRAINEE-16
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-5, STORY-TRAINER-6, STORY-TRAINER-12
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-5, STORY-TRAINER-6, STORY-TRAINER-12, STORY-TRAINER-21, STORY-TRAINER-23
 
 ## USECASE-10: Complete a Program
 

@@ -34,5 +34,5 @@
 | --- | --- |
 | Progression | The trainer’s decision to advance the trainee to a higher level. The trainer judges whether the trainee meets the current level’s completion criteria and maintains earlier foundations. |
 | Regression | The trainer’s decision to move the trainee back to an earlier level to rebuild a foundation. Past results remain on record, and the trainer determines what the trainee must demonstrate again. |
-| Pause | An agreed break that either the trainer or trainee can put into effect. Scheduled obligations and reminders stop, and the trainee resumes where they left off without losing progress. |
+| Pause | A break agreed on by both people. Only the trainer can pause or resume training. Obligations and reminders stop during the break, and progress is preserved. |
 | Program Completion | The trainer must confirm the target criteria are met before ending the program, even after the last defined level. A new program can focus on maintaining the result. |

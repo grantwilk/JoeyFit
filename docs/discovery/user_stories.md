@@ -22,7 +22,7 @@ The trainee works with a trainer to build a fitness routine they can sustain. Th
 | STORY-TRAINEE-14 | Join only through my existing trainer’s invitation | Start my program without a separate signup or trainer search. | [M1] |
 | STORY-TRAINEE-15 | Receive automatically generated workouts tailored to my commitments, progress, and trainer’s guidance | Follow a personalized plan without designing it myself. | [M1] |
 | STORY-TRAINEE-16 | Report pain, fatigue, or an injury and update the same training limits as my trainer | Keep upcoming workouts consistent with my current limitations. | [M1] |
-| STORY-TRAINEE-17 | Use the same pause and resume controls as my trainer and see the current program status | Keep my history without accumulating missed workouts when either of us pauses training. | [M1] |
+| STORY-TRAINEE-17 | Get notified when my trainer pauses or resumes training | Know when my commitments stop and when they start again. | [M1] |
 | STORY-TRAINEE-18 | See my trainer’s decision and explanation, correct a submitted report, or clarify its evidence | Resolve questions without logging the activity twice. | [M1] |
 | STORY-TRAINEE-19 | Review and manage access to my personal information | Understand who can use it and change those permissions. | [M3] |
 | STORY-TRAINEE-20 | Export or delete my personal information | Keep a copy of my history or remove it when I leave. | [M3] |
@@ -56,12 +56,15 @@ The trainer helps someone they already coach build consistency and become more i
 | STORY-TRAINER-12 | Update the same training limits as the trainee and see their changes | Keep generated workouts, scheduled work, and manual changes within current limits. | [M1] |
 | STORY-TRAINER-13 | Recognize a prolonged absence and reassess the starting point with the trainee | Help them return with a realistic plan. | [M2] |
 | STORY-TRAINER-14 | Accept, question, or reject evidence and explain why | Resolve discrepancies and make the next step clear. | [M1] |
-| STORY-TRAINER-15 | Use the same pause and resume controls as my trainee and see the current program status | Keep the training plan and reminders in sync when either of us pauses or resumes training. | [M1] |
+| STORY-TRAINER-15 | Pause and resume training as agreed with my trainee | Preserve progress without counting the break as missed work. | [M1] |
 | STORY-TRAINER-16 | See changes, missing evidence, and pending decisions together | Focus my review on what needs attention without opening every report. | [M1] |
 | STORY-TRAINER-17 | Use consistent, clearly labeled controls to review and update plans without reentering information | Finish routine coaching tasks in a few steps with minimal reading. | [M1] |
 | STORY-TRAINER-18 | Set up access and notifications once on Android or iOS | Keep reviewing progress without reconfiguring my device after each update. | [M1] |
 | STORY-TRAINER-19 | Configure training plans and review progress in a desktop browser without installing anything | Work on a larger screen and pick up where I left off on my phone. | [M1] |
 | STORY-TRAINER-20 | Decide which assigned activities can replace a scheduled workout | Count qualifying efforts toward the training schedule while keeping other tasks separate. | [M1] |
+| STORY-TRAINER-21 | Compare results against each maintenance criterion on a dashboard | Judge whether an earlier foundation needs attention. | [M1] |
+| STORY-TRAINER-22 | Schedule an agreed pause and return date in advance | Have training stop and restart on time without manual intervention. | [M2] |
+| STORY-TRAINER-23 | Get an alert when a maintenance criterion goes unmet | Decide whether to intervene between reviews. | [M2] |
 
 ## Supporter
 
