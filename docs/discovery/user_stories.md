@@ -2,15 +2,15 @@
 
 ## Trainee
 
-The trainee is working toward a fitness goal with a trainer who invites them to the platform. They need guidance and accountability that fit around their personal life and other commitments.
+The trainee works with a trainer to build a fitness routine they can sustain. They need guidance and accountability that fit around their personal life and other commitments.
 
 | ID | As a trainee, I want to… | So I can… | Milestone |
 | --- | --- | --- | --- |
-| T1 | See the goal and milestones my trainer and I agreed on | Recognize progress along the way. | [M1] |
+| T1 | See the commitments and milestones my trainer and I agreed on | Recognize progress even without a specific event or long-term target. | [M1] |
 | T2 | Understand what I need to be ready for the next step | Prepare at a pace that suits my abilities. | [M1] |
 | T3 | See upcoming activities and how much time they take | Fit training around my other commitments. | [M1] |
 | T4 | Share changes in my availability, energy, or circumstances | Work with my trainer to keep the plan realistic. | [M1] |
-| T5 | See how my progress compares with my goal and why my plan has changed | Understand what to keep doing and where to focus next. | [M1] |
+| T5 | Compare my activity with my agreed commitments and see why my plan has changed | Understand what to keep doing and where to focus next. | [M1] |
 | T6 | Know what to do next, how to do it, and why it matters | Train independently between conversations with my trainer. | [M1] |
 | T7 | Submit my activity and any required evidence together and see confirmation | Know the report is available to my trainer without logging it again. | [M1] |
 | T8 | Get a notification with my plan for the day and a follow-up reminder if an activity or its evidence is still outstanding | Follow through without having to remember to check the plan. | [M1] |
@@ -18,9 +18,9 @@ The trainee is working toward a fitness goal with a trainer who invites them to 
 | T10 | Reschedule an activity when my plans change and see how it affects upcoming training | Adjust to a disruption before I miss a commitment. | [M2] |
 | T11 | Invite supporters, choose what they can see, and stop sharing at any time | Get encouragement while keeping personal details and coaching conversations private. | [M2] |
 | T12 | See who cheered me on and which effort they recognized | Feel supported even when my next milestone is a long way off. | [M2] |
-| T13 | Record or confirm the goals, experience, limitations, and availability I discussed with my trainer | Get a plan that reflects my circumstances without repeating the conversation. | [M1] |
+| T13 | Record or confirm my experience, limitations, availability, and any optional long-term goals | Get a plan that reflects my circumstances without repeating the conversation. | [M1] |
 | T14 | Join only through my existing trainer’s invitation | Start my program without a separate signup or trainer search. | [M1] |
-| T15 | Receive activities tailored to my goals, progress, and trainer’s guidance | Follow a personalized plan without designing it myself. | [M1] |
+| T15 | Receive activities tailored to my commitments, progress, and trainer’s guidance | Follow a personalized plan without designing it myself. | [M1] |
 | T16 | Report pain, fatigue, or an injury and update the same training limits as my trainer | Keep upcoming activities consistent with my current limitations. | [M1] |
 | T17 | Use the same pause and resume controls as my trainer and see the current program status | Keep my history without accumulating missed activities when either of us pauses training. | [M1] |
 | T18 | See my trainer’s decision and explanation, correct a report, or add evidence | Resolve questions without logging the activity twice. | [M1] |
@@ -30,14 +30,15 @@ The trainee is working toward a fitness goal with a trainer who invites them to 
 | T22 | See consistent typography, spacing, and clear status cues from invitation through progress review | Recognize the next action and its result at a glance. | [M1] |
 | T23 | Keep my training records between my trainer and me by default | Share feedback and evidence without exposing them to others. | [M1] |
 | T24 | Complete setup once on Android or iOS, including enabling reminders | Return to my plan after updates without repeating setup. | [M1] |
+| T25 | Look back at how consistent training has benefited me over time | Find my own reasons to keep exercising independently. | [M1] |
 
 ## Trainer
 
-The trainer brings an existing coaching relationship to the platform and guides the trainee toward their goal. They need to understand the trainee's progress and challenges so they can adapt the training plan and offer support.
+The trainer helps someone they already coach build consistency and become more independent. They need to understand the trainee's progress and challenges so they can adapt the training plan and offer support.
 
 | ID | As a trainer, I want to… | So I can… | Milestone |
 | --- | --- | --- | --- |
-| R1 | Tailor training to the trainee's goals, experience, and circumstances | Give them personalized guidance without planning every activity myself. | [M1] |
+| R1 | Tailor training to the trainee's commitments, experience, and circumstances | Give them personalized guidance without planning every activity myself. | [M1] |
 | R2 | Agree with the trainee on how to measure progress and what evidence fits each milestone | Make expectations clear before training begins. | [M1] |
 | R3 | Compare planned activities with reported results, gaps, and obstacles | Spot patterns and decide where support would help most. | [M1] |
 | R4 | Review the evidence behind each reported activity | Recognize achievements and discuss anything that needs clarification. | [M1] |
