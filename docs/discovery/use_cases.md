@@ -189,10 +189,11 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Main Path
 
-1. The platform identifies which maintenance criteria the current training plan already covers.
-2. The platform incorporates any additional maintenance exercises into the scheduled workout within the trainee’s limits.
-3. The trainee completes the workout and submits one report.
-4. The trainer reviews the same evidence against each applicable criterion.
+1. The trainer plans each level so its demands and all earlier maintenance requirements fit the trainee’s available time.
+2. The platform checks which requirements the planned workouts already cover. For example, three scheduled workouts can meet a three-day routine requirement without extra exercises.
+3. The platform spreads any extra maintenance exercises across the week’s workouts within the trainee’s limits.
+4. The trainee submits one report per workout.
+5. The platform counts the same work toward every applicable criterion for the trainer to review.
 
 ### Other Paths
 
@@ -200,10 +201,12 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 | --- | --- |
 | The trainer allows an activity to replace a workout. | One report can satisfy the activity requirement and count toward the workout schedule. |
 | An activity does not qualify as a substitute. | Completing it leaves the scheduled workout outstanding. |
+| The combined work still exceeds the available time. | The platform flags the conflict for the trainer to revise the plan. |
 | Training limits prevent the planned work. | The trainer adjusts the plan within those limits or discusses a pause with the trainee. |
 
 ### Outcome
 
+- Maintenance criteria remain mandatory throughout the program.
 - The trainee reports each effort once.
 - The trainer can distinguish current progress from ongoing maintenance.
 
@@ -222,15 +225,17 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 ### Main Path
 
 1. The platform marks a scheduled workout missed if required evidence is absent at the end of the day.
-2. The trainee receives direct feedback about the gap and the next opportunity to resume.
-3. The trainer reviews the pattern and discusses any obstacles with the trainee.
-4. The trainer decides whether the plan or the current level needs to change.
+2. The next day’s status update acknowledges the miss and points to the next scheduled workout. On training days, this feedback appears in the workout notification.
+3. The trainee continues with the existing schedule. Missed workouts do not roll over automatically.
+4. The trainer reviews the pattern and decides whether to intervene.
 
 ### Other Paths
 
 | Condition | Response |
 | --- | --- |
-| The trainee completed the work but omitted evidence. | The trainee can supplement the report for trainer review. |
+| Misses form a pattern. | The platform calls out the pattern directly and suggests how to resume. Notification limits still apply. |
+| Required evidence arrives after the deadline. | The workout remains missed in M1. In M2, the trainee can submit late evidence for credit against the original workout. |
+| The trainee anticipates a scheduling conflict. | In M2, the trainee can reschedule before missing the workout. |
 | A submission failed. | The platform identifies the failure and helps the trainee recover the submission. |
 | Work was reported but performance fell below target. | Feedback identifies the shortfall while preserving the completed work. |
 | The trainee does not respond. | Automated follow-up stops at the notification limit. Further follow-up belongs to the trainer. |
@@ -242,8 +247,8 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Related Stories
 
-- [Trainee](user_stories.md#trainee): STORY-TRAINEE-9, STORY-TRAINEE-18, STORY-TRAINEE-21, STORY-TRAINEE-26
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-6, STORY-TRAINER-8, STORY-TRAINER-14
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-9, STORY-TRAINEE-10, STORY-TRAINEE-18, STORY-TRAINEE-21, STORY-TRAINEE-26, STORY-TRAINEE-29
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-6, STORY-TRAINER-7, STORY-TRAINER-8, STORY-TRAINER-14
 
 ## USECASE-8: Pause and Resume Training
 

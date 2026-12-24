@@ -23,7 +23,7 @@ The trainee works with a trainer to build a fitness routine they can sustain. Th
 | STORY-TRAINEE-15 | Receive automatically generated workouts tailored to my commitments, progress, and trainer’s guidance | Follow a personalized plan without designing it myself. | [M1] |
 | STORY-TRAINEE-16 | Report pain, fatigue, or an injury and update the same training limits as my trainer | Keep upcoming workouts consistent with my current limitations. | [M1] |
 | STORY-TRAINEE-17 | Use the same pause and resume controls as my trainer and see the current program status | Keep my history without accumulating missed workouts when either of us pauses training. | [M1] |
-| STORY-TRAINEE-18 | See my trainer’s decision and explanation, correct a report, or add evidence | Resolve questions without logging the activity twice. | [M1] |
+| STORY-TRAINEE-18 | See my trainer’s decision and explanation, correct a submitted report, or clarify its evidence | Resolve questions without logging the activity twice. | [M1] |
 | STORY-TRAINEE-19 | Review and manage access to my personal information | Understand who can use it and change those permissions. | [M3] |
 | STORY-TRAINEE-20 | Export or delete my personal information | Keep a copy of my history or remove it when I leave. | [M3] |
 | STORY-TRAINEE-21 | Know when a plan or report failed to process and how to recover | Avoid losing work or mistaking a failed submission for a missed workout. | [M1] |
@@ -31,9 +31,10 @@ The trainee works with a trainer to build a fitness routine they can sustain. Th
 | STORY-TRAINEE-23 | Keep my training records between my trainer and me by default | Share feedback and evidence without exposing them to others. | [M1] |
 | STORY-TRAINEE-24 | Complete setup once on Android or iOS, including enabling reminders | Return to my plan after updates without repeating setup. | [M1] |
 | STORY-TRAINEE-25 | Look back at how consistent training has benefited me over time | Find my own reasons to keep exercising independently. | [M1] |
-| STORY-TRAINEE-26 | Receive a notification when I miss a commitment or my performance falls below an agreed target | Understand where I fell short and what I can do next. | [M1] |
+| STORY-TRAINEE-26 | Receive next-day notice of each missed workout and direct feedback about recurring misses or performance below target | Understand where I fell short and what I can do next. | [M1] |
 | STORY-TRAINEE-27 | Get one optional reminder later in the day if a workout or its evidence is still outstanding | Complete the workout or submit my evidence before the day ends. | [M2] |
 | STORY-TRAINEE-28 | See which activities my trainer allows me to complete in place of a scheduled workout | Report the activity once and receive credit for both the level requirement and the workout. | [M1] |
+| STORY-TRAINEE-29 | Submit evidence after the day ends for a workout I completed on time | Have the work count toward my original schedule. | [M2] |
 
 ## Trainer
 
