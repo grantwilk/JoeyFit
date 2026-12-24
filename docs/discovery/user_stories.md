@@ -35,6 +35,8 @@ The trainee works with a trainer to build a fitness routine they can sustain. Th
 | STORY-TRAINEE-27 | Get one optional reminder later in the day if a workout or its evidence is still outstanding | Complete the workout or submit my evidence before the day ends. | [M2] |
 | STORY-TRAINEE-28 | See which activities my trainer allows me to complete in place of a scheduled workout | Report the activity once and receive credit for both the level requirement and the workout. | [M1] |
 | STORY-TRAINEE-29 | Submit evidence after the day ends for a workout I completed on time | Have the work count toward my original schedule. | [M2] |
+| STORY-TRAINEE-30 | Receive a unique reward when I finish a program | Celebrate how far I’ve come since the start of the program. | [M1] |
+| STORY-TRAINEE-31 | Keep full access to everything in my completed program | Revisit my plans, evidence, and results whenever I choose. | [M1] |
 
 ## Trainer
 
@@ -65,6 +67,8 @@ The trainer helps someone they already coach build consistency and become more i
 | STORY-TRAINER-21 | Compare results against each maintenance criterion on a dashboard | Judge whether an earlier foundation needs attention. | [M1] |
 | STORY-TRAINER-22 | Schedule an agreed pause and return date in advance | Have training stop and restart on time without manual intervention. | [M2] |
 | STORY-TRAINER-23 | Get an alert when a maintenance criterion goes unmet | Decide whether to intervene between reviews. | [M2] |
+| STORY-TRAINER-24 | Review any reported criterion as soon as it arrives or during my weekly review | Approve progress on my schedule using the same process for levels and the program target. | [M1] |
+| STORY-TRAINER-25 | Close the program once I confirm the target criteria are met | End all training obligations and automated follow-up immediately. | [M1] |
 
 ## Supporter
 

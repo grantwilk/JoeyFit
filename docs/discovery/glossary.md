@@ -16,14 +16,14 @@
 | Training Guidance | The trainer’s instructions for generating workouts at a given level. Guidance can range from a broad objective to specific exercises and restrictions. |
 | Workout | A scheduled session of one or more exercises that the platform generates from the trainer’s guidance. One workout can advance the current level and maintain earlier ones. |
 | Exercise | An individual movement or physical task within a workout, such as a squat or a walk. Its prescription can specify sets, repetitions, weight, time, or distance. |
-| Activity | A task the trainer assigns specifically to satisfy a level’s completion criterion. A trainer might count running a practice race toward the workout schedule while treating race registration as a separate task. |
+| Activity | A task the trainer assigns specifically to satisfy a completion criterion. A trainer might count running a practice race toward the workout schedule while treating race registration as a separate task. |
 
 ## Evaluation
 
 | Term | Definition |
 | --- | --- |
 | Criterion | A condition the trainer evaluates using an activity, a measurement, or their own assessment. |
-| Completion Criterion | A condition the trainee must meet to finish a level, such as being active five days a week for three consecutive weeks. |
+| Completion Criterion | A condition the trainee must meet to finish a level or the program, such as being active five days a week for three consecutive weeks. |
 | Maintenance Criterion | A condition that continues to apply after a level is complete. It can differ from the original completion criterion, and some levels need none. |
 | Measurement | An observed value used to evaluate a criterion, such as the number of active days in a week. |
 | Evidence | Information supporting the trainee’s report, such as a photo or training record. The trainee reports how closely they followed the workout on the honor system. |

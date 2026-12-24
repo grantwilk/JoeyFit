@@ -31,7 +31,6 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 - The program has a verifiable target.
 - The trainer has approved the first level.
 - Completing the last defined level does not automatically end the program.
-- The trainer evaluates the target criteria separately.
 
 ### Related Stories
 
@@ -93,6 +92,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 | A workout is scheduled. | The trainee receives the day’s plan in a notification that may also preview upcoming sessions. They complete the workout and submit one report with supporting evidence. |
 | A workout or its evidence is still outstanding later that day. | The trainee can receive one optional reminder. |
 | A trainer-assigned activity is outstanding. | The trainee sees it until they can complete it, then submits an explanation or evidence for trainer review. A pending activity alone does not trigger daily workout reminders. |
+| The trainee reports meeting a criterion. | The trainer can receive an immediate alert or review the report in the weekly summary. The same process applies to level and program criteria. |
 | No workout is scheduled. | The trainee receives no workout notification and accrues no missed workout. If no activity is due either, no report is required. |
 | A commitment is missed or performance falls below an agreed target. | The platform respects notification limits when explaining the gap and how to recover. The trainer decides whether the program needs to change. |
 | A submission fails. | The platform explains how to recover so the trainee can distinguish a delivery failure from a missed commitment. |
@@ -107,7 +107,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 ### Related Stories
 
 - [Trainee](user_stories.md#trainee): STORY-TRAINEE-3, STORY-TRAINEE-7, STORY-TRAINEE-8, STORY-TRAINEE-15, STORY-TRAINEE-18, STORY-TRAINEE-21, STORY-TRAINEE-26, STORY-TRAINEE-27
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-5, STORY-TRAINER-10, STORY-TRAINER-12, STORY-TRAINER-14
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-5, STORY-TRAINER-8, STORY-TRAINER-10, STORY-TRAINER-12, STORY-TRAINER-14, STORY-TRAINER-24
 
 ## USECASE-4: Conduct a Weekly Review
 
@@ -121,7 +121,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 2. The platform sends both people a phone notification that their weekly summary is ready.
 3. The trainee sees the upcoming schedule first, followed by a recap of the past week.
 4. The trainer sees the past week’s results first, followed by the upcoming plan.
-5. The trainer checks workout evidence and decides whether to approve reported activities.
+5. The trainer checks workout evidence and decides whether to approve outstanding reports of completed activities or criteria.
 6. The trainer uses the summary to decide when to contact the trainee or adjust the plan.
 
 ### Other Paths
@@ -141,7 +141,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 ### Related Stories
 
 - [Trainee](user_stories.md#trainee): STORY-TRAINEE-3, STORY-TRAINEE-5, STORY-TRAINEE-18
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-6, STORY-TRAINER-8, STORY-TRAINER-14, STORY-TRAINER-16
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-6, STORY-TRAINER-8, STORY-TRAINER-14, STORY-TRAINER-16, STORY-TRAINER-24
 
 ## USECASE-5: Complete a Level
 
@@ -152,7 +152,7 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 ### Main Path
 
 1. The platform checks the criteria as results and trainer approvals arrive.
-2. When the last criterion is satisfied, the platform immediately notifies the trainer that the trainee is eligible to advance.
+2. When all level criteria are satisfied, the platform shows the trainer that the trainee is eligible to advance.
 3. The trainer verifies the evidence and checks that earlier foundations still hold.
 4. The trainer confirms the next level is ready and promotes the trainee.
 5. The platform celebrates the achievement with a personal highlight, such as a statistic showing how far the trainee has come.
@@ -163,11 +163,11 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 | Condition | Response |
 | --- | --- |
-| An activity needs approval. | The platform alerts the trainer when the trainee submits it. The activity counts once approved. |
+| An activity needs approval. | The trainer can approve the activity upon submission or during the weekly review. It counts once approved. |
 | A criterion remains unmet. | The trainer can grant credit for that criterion without changing the rule or the reported results. |
 | An earlier foundation has lapsed. | The trainer reassesses that foundation using USECASE-9. |
 | The next level is unfinished or promotion is pending. | The platform continues following the current level’s workout guidance. The weekly summary flags the pending decision. |
-| The program target appears satisfied. | The trainer evaluates program completion separately in USECASE-10. |
+| The program target appears satisfied. | The trainer follows USECASE-10 to complete the program. |
 
 ### Outcome
 
@@ -324,28 +324,28 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 ### Starting Conditions
 
 - The program has a target state with verifiable criteria.
-- The trainer is evaluating whether the trainee has reached that state.
 
 ### Main Path
 
-1. The pair review progress against the program target, including any ongoing habits it requires.
-2. The trainer confirms that the evidence satisfies the target criteria and closes the program.
-3. The trainee reviews what they have achieved and decides with the trainer how to sustain it.
+1. The trainer reviews reported criteria through the same process used for levels in USECASE-3 and USECASE-4.
+2. Once all target criteria are satisfied, the trainer closes the program.
+3. The platform immediately stops generating workouts, tracking obligations, sending reminders, and issuing weekly summaries.
+4. The platform celebrates completion on a larger scale than a level promotion and gives the trainee a unique reward.
 
 ### Other Paths
 
 | Condition | Response |
 | --- | --- |
 | The last defined level is complete but the target remains unmet. | The program stays open. The trainer identifies the remaining gap and updates the plan. |
-| The trainee wants continued coaching. | The pair establish a new program using USECASE-1. Its target can be maintenance or further progress. |
-| The trainee chooses to continue independently. | The trainee can finish without enrolling in another program. |
+| The trainee wants to continue training on the platform. | The trainer and trainee start a new program from scratch using USECASE-1. |
 
 ### Outcome
 
-- The completed program retains its history.
-- The completed program generates no further workouts or reminders.
+- All automated follow-up for the completed program ends.
+- The trainee retains full access to everything in the completed program.
+- Further training requires a new program.
 
 ### Related Stories
 
-- [Trainee](user_stories.md#trainee): STORY-TRAINEE-5, STORY-TRAINEE-25
-- [Trainer](user_stories.md#trainer): STORY-TRAINER-2, STORY-TRAINER-5
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-25, STORY-TRAINEE-30, STORY-TRAINEE-31
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-2, STORY-TRAINER-8, STORY-TRAINER-14, STORY-TRAINER-24, STORY-TRAINER-25
