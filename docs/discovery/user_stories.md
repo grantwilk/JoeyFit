@@ -13,7 +13,7 @@ The trainee works with a trainer to build a fitness routine they can sustain. Th
 | T5 | Compare my activity with my agreed commitments and see why my plan has changed | Understand what to keep doing and where to focus next. | [M1] |
 | T6 | Know what to do next, how to do it, and why it matters | Train independently between conversations with my trainer. | [M1] |
 | T7 | Submit my activity and any required evidence together and see confirmation | Know the report is available to my trainer without logging it again. | [M1] |
-| T8 | Get a notification with my plan for the day and a follow-up reminder if an activity or its evidence is still outstanding | Follow through without having to remember to check the plan. | [M1] |
+| T8 | Receive one notification with my workout plan each scheduled training day | Know what to do without having to check the plan myself. | [M1] |
 | T9 | See what I missed and how to resume | Get back on track after an interruption. | [M1] |
 | T10 | Reschedule an activity when my plans change and see how it affects upcoming training | Adjust to a disruption before I miss a commitment. | [M2] |
 | T11 | Invite supporters, choose what they can see, and stop sharing at any time | Get encouragement while keeping personal details and coaching conversations private. | [M2] |
@@ -31,6 +31,8 @@ The trainee works with a trainer to build a fitness routine they can sustain. Th
 | T23 | Keep my training records between my trainer and me by default | Share feedback and evidence without exposing them to others. | [M1] |
 | T24 | Complete setup once on Android or iOS, including enabling reminders | Return to my plan after updates without repeating setup. | [M1] |
 | T25 | Look back at how consistent training has benefited me over time | Find my own reasons to keep exercising independently. | [M1] |
+| T26 | Receive a notification when I miss a commitment or my performance falls below an agreed target | Understand where I fell short and what I can do next. | [M1] |
+| T27 | Get one optional reminder later in the day if an activity or its evidence is still outstanding | Complete the activity or submit my evidence before the day ends. | [M2] |
 
 ## Trainer
 
