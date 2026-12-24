@@ -28,7 +28,7 @@
 - Tie decisions to agreed needs. Confirm behavior changes with the maintainer.
 - Explain trade-offs, ownership, and failure handling independently of rollout milestones. Flag assumptions and unverified choices in the PR.
 
-### Documentation
+## Documentation
 
 - Use the `docs/` folder to maintain project-specific documentation.
 - Edit `docs/` only when explicitly requested and stay within the agreed scope.
