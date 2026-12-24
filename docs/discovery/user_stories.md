@@ -29,6 +29,7 @@ The trainee is working toward a fitness goal with a trainer who invites them to 
 | T21 | Know when a plan or report failed to process and how to recover | Avoid losing work or mistaking a failed submission for a missed activity. | [M1] |
 | T22 | See consistent typography, spacing, and clear status cues from invitation through progress review | Recognize the next action and its result at a glance. | [M1] |
 | T23 | Keep my training records between my trainer and me by default | Share feedback and evidence without exposing them to others. | [M1] |
+| T24 | Complete setup once on Android or iOS, including enabling reminders | Return to my plan after updates without repeating setup. | [M1] |
 
 ## Trainer
 
@@ -53,6 +54,8 @@ The trainer brings an existing coaching relationship to the platform and guides 
 | R15 | Use the same pause and resume controls as my trainee and see the current program status | Keep activities and reminders in sync when either of us pauses or resumes training. | [M1] |
 | R16 | See changes, missing evidence, and pending decisions together | Focus my review on what needs attention without opening every activity. | [M1] |
 | R17 | Use consistent, clearly labeled controls to review and update plans without reentering information | Finish routine coaching tasks in a few steps with minimal reading. | [M1] |
+| R18 | Set up access and notifications once on Android or iOS | Keep reviewing progress without reconfiguring my device after each update. | [M1] |
+| R19 | Configure training plans and review progress in a desktop browser without installing anything | Work on a larger screen and pick up where I left off on my phone. | [M1] |
 
 ## Supporter
 
@@ -72,11 +75,17 @@ The developer keeps the platform reliable and affordable for everyone who uses i
 | --- | --- | --- | --- |
 | D1 | Detect and resolve service failures | Keep training and coaching dependable. | [M1] |
 | D2 | Support different goals, schedules, and measures of progress | Let trainers adapt their programs without needing a software change. | [M2] |
-| D3 | Track and minimize the cost of running the platform | Keep it affordable as more people use it. | [M1] |
+| D3 | See the total monthly cost of running the pilot | Keep recurring costs around $10 a month or less. | [M1] |
 | D4 | Use tools and infrastructure that AI coding agents can inspect, change, and test | Delegate most development and routine maintenance while retaining oversight. | [M1] |
-| D5 | Automate routine operations and flag exceptions that need my judgment | Keep the platform running with minimal hands-on work. | [M1] |
-| D6 | Verify that changes still let each role carry out its tasks | Improve one part of the platform without disrupting another. | [M1] |
+| D5 | Delegate routine operations to automation and get alerts for exceptions that need my judgment | Step in only when the service needs human help. | [M1] |
+| D6 | Have agents exercise each affected role’s workflow with fictional data | Review evidence of what changed before asking people to try it. | [M1] |
 | D7 | Restore interrupted services and recover training records | Preserve progress without asking people to reconstruct their history. | [M1] |
+| D8 | Run the pilot on managed infrastructure under one account where practical | Avoid self-hosting and juggling providers. | [M1] |
+| D9 | Deliver approved updates without publishing to an app store | Keep everyone current without manual installations. | [M1] |
+| D10 | Work directly with an agent to define user needs and compare design options | Shape the product around participant feedback before implementation. | [M1] |
+| D11 | Delegate implementation to coding agents and review working changes and validation results | Make the final call on whether the solution meets real user needs. | [M1] |
+| D12 | Give an agent a failure report and see its diagnosis and recovery options | Help resolve exceptional problems without routinely monitoring the service. | [M1] |
+| D13 | Verify each affected role’s experience on Android first, then iOS and desktop browsers | Catch problems that only appear on a particular device or when switching devices. | [M1] |
 
 [M1]: milestones.md#m1-foundational-development
 [M2]: milestones.md#m2-extensions
