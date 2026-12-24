@@ -6,7 +6,9 @@ Program setup and trainee onboarding can happen in either order or together. Tra
 
 ### Starting Conditions
 
-The trainer is preparing a program for someone they coach. The trainee can contribute before or during planning, including outside the platform.
+- The trainer is preparing a program for an existing trainee.
+- The trainee can contribute before or during planning.
+- The pair can discuss the program outside the platform.
 
 ### Main Path
 
@@ -26,18 +28,22 @@ The trainer is preparing a program for someone they coach. The trainee can contr
 
 ### Outcome
 
-The program has a verifiable target and an approved starting level. Completing the last level defined so far does not automatically complete the program. The trainer evaluates the target criteria separately.
+- The program has a verifiable target.
+- The trainer has approved the first level.
+- Completing the last defined level does not automatically end the program.
+- The trainer evaluates the target criteria separately.
 
-**Related Stories**
+### Related Stories
 
-- [Trainee](user_stories.md#trainee) — STORY-TRAINEE-1, STORY-TRAINEE-13
-- [Trainer](user_stories.md#trainer) — STORY-TRAINER-1, STORY-TRAINER-2, STORY-TRAINER-5, STORY-TRAINER-9, STORY-TRAINER-10
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-1, STORY-TRAINEE-13
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-1, STORY-TRAINER-2, STORY-TRAINER-5, STORY-TRAINER-9, STORY-TRAINER-10
 
 ## USECASE-2: Onboard a Trainee
 
 ### Starting Conditions
 
-A trainer and trainee already work together. The trainer can invite the trainee at any stage of planning.
+- The trainer and trainee already work together.
+- The trainer can invite the trainee at any stage of planning.
 
 ### Main Path
 
@@ -56,18 +62,22 @@ A trainer and trainee already work together. The trainer can invite the trainee 
 
 ### Outcome
 
-The trainee has access through their trainer. Once training begins, the trainee can see what is expected and how to report progress.
+- The trainee has access through their trainer.
+- Once training begins, the trainee can see their commitments.
+- The active plan explains how to report progress.
 
-**Related Stories**
+### Related Stories
 
-- [Trainee](user_stories.md#trainee) — STORY-TRAINEE-13, STORY-TRAINEE-14, STORY-TRAINEE-16, STORY-TRAINEE-24
-- [Trainer](user_stories.md#trainer) — STORY-TRAINER-9, STORY-TRAINER-12
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-13, STORY-TRAINEE-14, STORY-TRAINEE-16, STORY-TRAINEE-24
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-9, STORY-TRAINER-12
 
 ## USECASE-3: Follow a Training Week
 
 ### Starting Conditions
 
-The trainee has joined an active program. The current level and any continuing maintenance criteria determine what the week requires.
+- The trainee has joined an active program.
+- The current level sets the week’s requirements.
+- Maintenance criteria from earlier levels still apply.
 
 ### Main Path
 
@@ -92,9 +102,12 @@ A proposed weekly digest would summarize outstanding activities and scheduled wo
 
 ### Outcome
 
-Both people can see what was completed, what remains open, and what needs a decision. The trainer decides whether the trainee stays at the current level, advances, or revisits an earlier one.
+- Both people can see completed work.
+- Both can identify outstanding commitments.
+- Both can see which decisions are pending.
+- The trainer decides whether the trainee stays, advances, or returns to an earlier level.
 
-**Related Stories**
+### Related Stories
 
-- [Trainee](user_stories.md#trainee) — STORY-TRAINEE-3, STORY-TRAINEE-7, STORY-TRAINEE-8, STORY-TRAINEE-15, STORY-TRAINEE-18, STORY-TRAINEE-21, STORY-TRAINEE-26, STORY-TRAINEE-27
-- [Trainer](user_stories.md#trainer) — STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-5, STORY-TRAINER-10, STORY-TRAINER-12, STORY-TRAINER-14
+- [Trainee](user_stories.md#trainee): STORY-TRAINEE-3, STORY-TRAINEE-7, STORY-TRAINEE-8, STORY-TRAINEE-15, STORY-TRAINEE-18, STORY-TRAINEE-21, STORY-TRAINEE-26, STORY-TRAINEE-27
+- [Trainer](user_stories.md#trainer): STORY-TRAINER-3, STORY-TRAINER-4, STORY-TRAINER-5, STORY-TRAINER-10, STORY-TRAINER-12, STORY-TRAINER-14
