@@ -69,7 +69,7 @@ A supporter is someone the trainee invites to follow their progress. They celebr
 
 ## Developer
 
-The developer [guides development](developer_workflow.md) and keeps the platform reliable and affordable for everyone who uses it. They choose tools and infrastructure that let AI coding agents handle most development and maintenance with minimal manual intervention.
+The developer keeps the platform reliable and affordable for everyone who uses it. They choose tools and infrastructure that let AI coding agents handle most development and maintenance with minimal manual intervention.
 
 | ID | As a developer, I want to… | So I can… | Milestone |
 | --- | --- | --- | --- |
@@ -77,15 +77,15 @@ The developer [guides development](developer_workflow.md) and keeps the platform
 | D2 | Support different goals, schedules, and measures of progress | Let trainers adapt their programs without needing a software change. | [M2] |
 | D3 | See the total monthly cost of running the pilot | Keep recurring costs around $10 a month or less. | [M1] |
 | D4 | Use tools and infrastructure that AI coding agents can inspect, change, and test | Delegate most development and routine maintenance while retaining oversight. | [M1] |
-| D5 | Automate routine operations and flag exceptions that need my judgment | Keep the platform running with minimal hands-on work. | [M1] |
+| D5 | Delegate routine operations to automation and get alerts for exceptions that need my judgment | Step in only when the service needs human help. | [M1] |
 | D6 | Have agents exercise each affected role’s workflow with fictional data | Review evidence of what changed before asking people to try it. | [M1] |
 | D7 | Restore interrupted services and recover training records | Preserve progress without asking people to reconstruct their history. | [M1] |
 | D8 | Run the pilot on managed infrastructure under one account where practical | Avoid self-hosting and juggling providers. | [M1] |
-| D9 | Deploy approved changes automatically when they merge | Release updates without publishing to an app store or installing builds on user devices. | [M1] |
-| D10 | Turn participant feedback into a proposed change with an agent | Agree on the intended outcome and how to check it before implementation. | [M1] |
-| D11 | Review a working change and its validation results with an agent | Check it against real user needs and decide whether to accept it. | [M1] |
+| D9 | Deliver approved updates without publishing to an app store | Keep everyone current without manual installations. | [M1] |
+| D10 | Work directly with an agent to define user needs and compare design options | Shape the product around participant feedback before implementation. | [M1] |
+| D11 | Delegate implementation to coding agents and review working changes and validation results | Make the final call on whether the solution meets real user needs. | [M1] |
 | D12 | Give an agent a failure report and see its diagnosis and recovery options | Help resolve exceptional problems without routinely monitoring the service. | [M1] |
-| D13 | Verify the pilot on Android first and on iOS before release | Support both platforms from the first milestone and catch device-specific problems. | [M1] |
+| D13 | Verify each affected role’s experience on Android first, then iOS and desktop browsers | Catch problems that only appear on a particular device or when switching devices. | [M1] |
 
 [M1]: milestones.md#m1-foundational-development
 [M2]: milestones.md#m2-extensions
